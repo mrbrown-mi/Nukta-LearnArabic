@@ -1,0 +1,898 @@
+# nukta-library version=1 words=410 phrases=486
+type	category	arabic	translit	bengali	english	reply_arabic	reply_translit	reply_bengali
+word	Home	بَيْت	Bayt	বাড়ি	House			
+word	Home	بَاب	Bab	দরজা	Door			
+word	Home	غُرْفَة	Ghurfa	ঘর	Room			
+word	Home	مَطْبَخ	Matbakh	রান্নাঘর	Kitchen			
+word	Home	حَمَّام	Hammam	বাথরুম	Bathroom			
+word	Home	سَرِير	Sarir	বিছানা	Bed			
+word	Home	كُرْسِيّ	Kursi	চেয়ার	Chair			
+word	Home	طَاوِلَة	Tawila	টেবিল	Table			
+word	Home	نَافِذَة	Nafidha	জানালা	Window			
+word	Home	مِفْتَاح	Miftah	চাবি	Key			
+word	Home	ثَلَّاجَة	Thallaja	ফ্রিজ	Fridge			
+word	Home	مُكَيِّف	Mukayyif	এসি	Air conditioner			
+word	Food	مَاء	Ma	পানি	Water			
+word	Food	خُبْز	Khubz	রুটি	Bread			
+word	Food	أَرُزّ	Aruzz	ভাত	Rice			
+word	Food	دَجَاج	Dajaj	মুরগি	Chicken			
+word	Food	لَحْم	Lahm	মাংস	Meat			
+word	Food	سَمَك	Samak	মাছ	Fish			
+word	Food	بَيْض	Bayd	ডিম	Egg			
+word	Food	حَلِيب	Halib	দুধ	Milk			
+word	Food	شَاي	Shay	চা	Tea			
+word	Food	قَهْوَة	Qahwa	কফি	Coffee			
+word	Food	سُكَّر	Sukkar	চিনি	Sugar			
+word	Food	مِلْح	Milh	লবণ	Salt			
+word	Family	أَب	Ab	বাবা	Father			
+word	Family	أُمّ	Umm	মা	Mother			
+word	Family	أَخ	Akh	ভাই	Brother			
+word	Family	أُخْت	Ukht	বোন	Sister			
+word	Family	اِبْن	Ibn	ছেলে	Son			
+word	Family	بِنْت	Bint	মেয়ে	Daughter			
+word	Family	زَوْج	Zawj	স্বামী	Husband			
+word	Family	زَوْجَة	Zawja	স্ত্রী	Wife			
+word	Family	صَدِيق	Sadiq	বন্ধু	Friend			
+word	Family	طِفْل	Tifl	শিশু	Child			
+word	Family	رَجُل	Rajul	পুরুষ	Man			
+word	Family	اِمْرَأَة	Imra'a	নারী	Woman			
+word	Work	عَمَل	Amal	কাজ	Work			
+word	Work	مُدِير	Mudir	ম্যানেজার	Manager			
+word	Work	مَكْتَب	Maktab	অফিস	Office			
+word	Work	مَصْنَع	Masna	কারখানা	Factory			
+word	Work	مُهَنْدِس	Muhandis	ইঞ্জিনিয়ার	Engineer			
+word	Work	عَامِل	Amil	শ্রমিক	Worker			
+word	Work	رَاتِب	Ratib	বেতন	Salary			
+word	Work	إِجَازَة	Ijaza	ছুটি	Leave			
+word	Work	اِجْتِمَاع	Ijtima	মিটিং	Meeting			
+word	Work	مَشْرُوع	Mashru	প্রজেক্ট	Project			
+word	Work	أَدَاة	Ada	যন্ত্র	Tool			
+word	Work	مُعِدَّة	Mu'adda	মেশিন	Machine			
+word	Animals	قِطَّة	Qitta	বিড়াল	Cat			
+word	Animals	كَلْب	Kalb	কুকুর	Dog			
+word	Animals	جَمَل	Jamal	উট	Camel			
+word	Animals	حِصَان	Hisan	ঘোড়া	Horse			
+word	Animals	بَقَرَة	Baqara	গরু	Cow			
+word	Animals	غَنَم	Ghanam	ভেড়া	Sheep			
+word	Animals	مَاعِز	Ma'iz	ছাগল	Goat			
+word	Animals	دَجَاجَة	Dajaja	মুরগি	Hen			
+word	Animals	سَمَكَة	Samaka	মাছ	Fish			
+word	Animals	طَائِر	Tair	পাখি	Bird			
+word	Animals	أَسَد	Asad	সিংহ	Lion			
+word	Animals	فِيل	Fil	হাতি	Elephant			
+word	Body	رَأْس	Ra's	মাথা	Head			
+word	Body	عَيْن	Ayn	চোখ	Eye			
+word	Body	أُذُن	Udhun	কান	Ear			
+word	Body	أَنْف	Anf	নাক	Nose			
+word	Body	فَم	Fam	মুখ	Mouth			
+word	Body	يَد	Yad	হাত	Hand			
+word	Body	رِجْل	Rijl	পা	Leg			
+word	Body	قَلْب	Qalb	হৃদয়	Heart			
+word	Body	بَطْن	Batn	পেট	Stomach			
+word	Body	ظَهْر	Zahr	পিঠ	Back			
+word	Body	شَعْر	Sha'r	চুল	Hair			
+word	Body	سِنّ	Sinn	দাঁত	Tooth			
+word	Time	يَوْم	Yawm	দিন	Day			
+word	Time	لَيْل	Layl	রাত	Night			
+word	Time	صَبَاح	Sabah	সকাল	Morning			
+word	Time	مَسَاء	Masa	সন্ধ্যা	Evening			
+word	Time	سَاعَة	Sa'a	ঘণ্টা/ঘড়ি	Hour/Clock			
+word	Time	دَقِيقَة	Daqiqa	মিনিট	Minute			
+word	Time	أُسْبُوع	Usbu	সপ্তাহ	Week			
+word	Time	شَهْر	Shahr	মাস	Month			
+word	Time	سَنَة	Sana	বছর	Year			
+word	Time	الْيَوْم	Al-yawm	আজ	Today			
+word	Time	غَدًا	Ghadan	আগামীকাল	Tomorrow			
+word	Time	أَمْس	Ams	গতকাল	Yesterday			
+word	Shop	سُوق	Suq	বাজার	Market			
+word	Shop	مَحَلّ	Mahall	দোকান	Shop			
+word	Shop	سِعْر	Si'r	দাম	Price			
+word	Shop	رِيَال	Riyal	রিয়াল	Riyal			
+word	Shop	نُقُود	Nuqud	টাকা	Money			
+word	Shop	رَخِيص	Rakhis	সস্তা	Cheap			
+word	Shop	غَالِي	Ghali	দামি	Expensive			
+word	Shop	كَبِير	Kabir	বড়	Big			
+word	Shop	صَغِير	Saghir	ছোট	Small			
+word	Shop	جَدِيد	Jadid	নতুন	New			
+word	Shop	قَدِيم	Qadim	পুরনো	Old			
+word	Shop	كِيس	Kis	ব্যাগ	Bag			
+word	Travel	سَيَّارَة	Sayyara	গাড়ি	Car			
+word	Travel	طَرِيق	Tariq	রাস্তা	Road			
+word	Travel	مَطَار	Matar	বিমানবন্দর	Airport			
+word	Travel	طَائِرَة	Taira	বিমান	Airplane			
+word	Travel	مَدِينَة	Madina	শহর	City			
+word	Travel	فُنْدُق	Funduq	হোটেল	Hotel			
+word	Travel	يَمِين	Yamin	ডান	Right			
+word	Travel	يَسَار	Yasar	বাম	Left			
+word	Travel	قَرِيب	Qarib	কাছে	Near			
+word	Travel	بَعِيد	Ba'id	দূরে	Far			
+word	Travel	هُنَا	Huna	এখানে	Here			
+word	Travel	هُنَاك	Hunaka	সেখানে	There			
+word	Nature	شَمْس	Shams	সূর্য	Sun			
+word	Nature	قَمَر	Qamar	চাঁদ	Moon			
+word	Nature	نَجْم	Najm	তারা	Star			
+word	Nature	سَمَاء	Sama	আকাশ	Sky			
+word	Nature	أَرْض	Ard	মাটি	Earth			
+word	Nature	بَحْر	Bahr	সমুদ্র	Sea			
+word	Nature	نَهْر	Nahr	নদী	River			
+word	Nature	شَجَرَة	Shajara	গাছ	Tree			
+word	Nature	زَهْرَة	Zahra	ফুল	Flower			
+word	Nature	مَطَر	Matar	বৃষ্টি	Rain			
+word	Nature	رِيح	Rih	বাতাস	Wind			
+word	Nature	حَرّ	Harr	গরম	Hot			
+word	Home	جِدَار	Jidar	দেয়াল	Wall			
+word	Home	سَقْف	Saqf	ছাদ	Roof			
+word	Home	أَرْضِيَّة	Ardiyya	মেঝে	Floor			
+word	Home	مِرْآة	Mir'a	আয়না	Mirror			
+word	Home	مِصْبَاح	Misbah	বাতি	Lamp			
+word	Home	مِرْوَحَة	Mirwaha	পাখা	Fan			
+word	Home	وِسَادَة	Wisada	বালিশ	Pillow			
+word	Home	بَطَّانِيَّة	Battaniyya	কম্বল	Blanket			
+word	Home	مِنْشَفَة	Minshafa	তোয়ালে	Towel			
+word	Home	صَابُون	Sabun	সাবান	Soap			
+word	Home	سِتَارَة	Sitara	পর্দা	Curtain			
+word	Home	مَغْسَلَة	Maghsala	বেসিন	Washbasin			
+word	Food	تَمْر	Tamr	খেজুর	Dates			
+word	Food	تُفَّاح	Tuffah	আপেল	Apple			
+word	Food	مَوْز	Mawz	কলা	Banana			
+word	Food	بُرْتُقَال	Burtuqal	কমলা	Orange (fruit)			
+word	Food	عِنَب	Inab	আঙুর	Grapes			
+word	Food	بَطَاطِس	Batatis	আলু	Potato			
+word	Food	بَصَل	Basal	পেঁয়াজ	Onion			
+word	Food	ثُوم	Thum	রসুন	Garlic			
+word	Food	طَمَاطِم	Tamatim	টমেটো	Tomato			
+word	Food	خِيَار	Khiyar	শসা	Cucumber			
+word	Food	جَزَر	Jazar	গাজর	Carrot			
+word	Food	خُضَار	Khudar	সবজি	Vegetables			
+word	Food	فَاكِهَة	Fakiha	ফল	Fruit			
+word	Food	عَسَل	Asal	মধু	Honey			
+word	Food	زَيْت	Zayt	তেল	Oil			
+word	Food	دَقِيق	Daqiq	আটা/ময়দা	Flour			
+word	Food	فِلْفِل	Filfil	মরিচ	Chilli / pepper			
+word	Food	لَيْمُون	Laymun	লেবু	Lemon			
+word	Family	جَدّ	Jadd	দাদা/নানা	Grandfather			
+word	Family	جَدَّة	Jadda	দাদি/নানি	Grandmother			
+word	Family	عَمّ	Amm	চাচা	Paternal uncle			
+word	Family	عَمَّة	Amma	ফুফু	Paternal aunt			
+word	Family	خَال	Khal	মামা	Maternal uncle			
+word	Family	خَالَة	Khala	খালা	Maternal aunt			
+word	Family	حَفِيد	Hafid	নাতি	Grandson			
+word	Family	جَار	Jar	প্রতিবেশী	Neighbour			
+word	Family	ضَيْف	Dayf	অতিথি	Guest			
+word	Family	نَاس	Nas	মানুষজন	People			
+word	Work	شَرِكَة	Sharika	কোম্পানি	Company			
+word	Work	مَزْرَعَة	Mazra'a	খামার	Farm			
+word	Work	حَقْل	Haql	ক্ষেত/মাঠ	Field			
+word	Work	سَائِق	Sa'iq	চালক	Driver			
+word	Work	شُرْطِيّ	Shurti	পুলিশ	Policeman			
+word	Work	بَنَّاء	Banna'	রাজমিস্ত্রি	Builder / mason			
+word	Work	كَهْرَبَائِيّ	Kahraba'i	ইলেকট্রিশিয়ান	Electrician			
+word	Work	سَبَّاك	Sabbak	প্লাম্বার	Plumber			
+word	Work	نَجَّار	Najjar	কাঠমিস্ত্রি	Carpenter			
+word	Work	حَارِس	Haris	প্রহরী	Guard			
+word	Work	زَمِيل	Zamil	সহকর্মী	Colleague			
+word	Work	عَقْد	Aqd	চুক্তি	Contract			
+word	Work	تَأْشِيرَة	Ta'shira	ভিসা	Visa			
+word	Work	إِقَامَة	Iqama	ইকামা (বসবাসের অনুমতি)	Residence permit (Iqama)			
+word	Work	جَوَازُ سَفَر	Jawaz safar	পাসপোর্ট	Passport			
+word	Animals	ثَعْلَب	Tha'lab	শিয়াল	Fox			
+word	Animals	ذِئْب	Dhi'b	নেকড়ে	Wolf			
+word	Animals	أَرْنَب	Arnab	খরগোশ	Rabbit			
+word	Animals	بَطَّة	Batta	হাঁস	Duck			
+word	Animals	حَمَامَة	Hamama	কবুতর	Pigeon			
+word	Animals	سُلَحْفَاة	Sulahfa	কচ্ছপ	Turtle			
+word	Animals	ثُعْبَان	Thu'ban	সাপ	Snake			
+word	Animals	نَمِر	Namir	বাঘ	Tiger			
+word	Animals	قِرْد	Qird	বানর	Monkey			
+word	Animals	نَحْلَة	Nahla	মৌমাছি	Bee			
+word	Animals	فَرَاشَة	Farasha	প্রজাপতি	Butterfly			
+word	Animals	عَقْرَب	Aqrab	বিচ্ছু	Scorpion			
+word	Body	وَجْه	Wajh	মুখমণ্ডল	Face			
+word	Body	جَبْهَة	Jabha	কপাল	Forehead			
+word	Body	خَدّ	Khadd	গাল	Cheek			
+word	Body	ذَقْن	Dhaqn	থুতনি	Chin			
+word	Body	رَقَبَة	Raqaba	ঘাড়/গলা	Neck			
+word	Body	كَتِف	Katif	কাঁধ	Shoulder			
+word	Body	صَدْر	Sadr	বুক	Chest			
+word	Body	ذِرَاع	Dhira'	বাহু	Arm			
+word	Body	إِصْبَع	Isba'	আঙুল	Finger			
+word	Body	رُكْبَة	Rukba	হাঁটু	Knee			
+word	Body	قَدَم	Qadam	পায়ের পাতা	Foot			
+word	Body	دَم	Dam	রক্ত	Blood			
+word	Body	عَظْم	Azm	হাড়	Bone			
+word	Body	جِلْد	Jild	চামড়া	Skin			
+word	Time	ظَهِيرَة	Zahira	দুপুর	Midday			
+word	Time	عَصْر	Asr	বিকেল	Afternoon			
+word	Time	فَجْر	Fajr	ভোর	Dawn			
+word	Time	لَحْظَة	Lahza	মুহূর্ত	Moment			
+word	Time	ثَانِيَة	Thaniya	সেকেন্ড	Second			
+word	Time	عَام	Am	বছর	Year			
+word	Time	قَرْن	Qarn	শতাব্দী	Century			
+word	Time	مَوْعِد	Maw'id	নির্ধারিত সময়	Appointment / set time			
+word	Time	عُطْلَة	Utla	ছুটির দিন	Holiday			
+word	Time	رَمَضَان	Ramadan	রমজান	Ramadan			
+word	Time	عِيد	Id	ঈদ	Eid			
+word	Time	جُمُعَة	Jumu'a	শুক্রবার/জুমা	Friday			
+word	Shop	بَائِع	Ba'i'	বিক্রেতা	Seller			
+word	Shop	مُشْتَرِي	Mushtari	ক্রেতা	Buyer			
+word	Shop	فَاتُورَة	Fatura	বিল/রসিদ	Bill / invoice			
+word	Shop	خَصْم	Khasm	ছাড়	Discount			
+word	Shop	مَقَاس	Maqas	মাপ/সাইজ	Size			
+word	Shop	نَوْع	Naw'	ধরন	Type / kind			
+word	Shop	جَوْدَة	Jawda	মান	Quality			
+word	Shop	وَزْن	Wazn	ওজন	Weight			
+word	Shop	كِيلُو	Kilo	কেজি	Kilo			
+word	Shop	مِيزَان	Mizan	দাঁড়িপাল্লা	Scales			
+word	Shop	رَفّ	Raff	তাক	Shelf			
+word	Shop	عُلْبَة	Ulba	বাক্স/কৌটা	Box / tin			
+word	Travel	حَافِلَة	Hafila	বাস	Bus			
+word	Travel	قِطَار	Qitar	ট্রেন	Train			
+word	Travel	سَفِينَة	Safina	জাহাজ	Ship			
+word	Travel	دَرَّاجَة	Darraja	সাইকেল	Bicycle			
+word	Travel	جِسْر	Jisr	সেতু	Bridge			
+word	Travel	مَحَطَّة	Mahatta	স্টেশন	Station			
+word	Travel	تَذْكِرَة	Tadhkira	টিকিট	Ticket			
+word	Travel	حَقِيبَة	Haqiba	ব্যাগ/স্যুটকেস	Bag / suitcase			
+word	Travel	خَرِيطَة	Kharita	মানচিত্র	Map			
+word	Travel	مِينَاء	Mina'	বন্দর	Port			
+word	Travel	قَرْيَة	Qarya	গ্রাম	Village			
+word	Travel	شَارِع	Shari'	সড়ক	Street			
+word	Nature	جَبَل	Jabal	পাহাড়	Mountain			
+word	Nature	صَحْرَاء	Sahra'	মরুভূমি	Desert			
+word	Nature	وَادِي	Wadi	উপত্যকা	Valley			
+word	Nature	غَابَة	Ghaba	বন	Forest			
+word	Nature	بُحَيْرَة	Buhayra	হ্রদ	Lake			
+word	Nature	ثَلْج	Thalj	বরফ	Snow / ice			
+word	Nature	سَحَاب	Sahab	মেঘ	Cloud			
+word	Nature	بَرْق	Barq	বিদ্যুৎ চমক	Lightning			
+word	Nature	رَعْد	Ra'd	বজ্র	Thunder			
+word	Nature	تُرَاب	Turab	মাটি/ধুলো	Soil / dust			
+word	Nature	حَجَر	Hajar	পাথর	Stone			
+word	Nature	رَمْل	Raml	বালি	Sand			
+word	Nature	وَرَقَة	Waraqa	পাতা	Leaf			
+word	Clothes	مَلَابِس	Malabis	পোশাক	Clothes			
+word	Clothes	قَمِيص	Qamis	শার্ট	Shirt			
+word	Clothes	بَنْطَلُون	Bantalun	প্যান্ট	Trousers			
+word	Clothes	ثَوْب	Thawb	থোব	Thobe			
+word	Clothes	عَبَايَة	Abaya	আবায়া/বোরকা	Abaya			
+word	Clothes	حِجَاب	Hijab	হিজাব	Hijab			
+word	Clothes	حِذَاء	Hidha'	জুতা	Shoes			
+word	Clothes	جَوْرَب	Jawrab	মোজা	Socks			
+word	Clothes	قُبَّعَة	Qubba'a	টুপি	Hat / cap			
+word	Clothes	نَظَّارَة	Nazzara	চশমা	Glasses			
+word	Clothes	سَاعَةُ يَد	Sa'at yad	হাতঘড়ি	Wristwatch			
+word	Clothes	حِزَام	Hizam	বেল্ট	Belt			
+word	Clothes	جَيْب	Jayb	পকেট	Pocket			
+word	Clothes	قُفَّاز	Quffaz	গ্লাভস	Gloves			
+word	Clothes	خُوذَة	Khudha	হেলমেট	Helmet			
+word	Clothes	مِعْطَف	Mi'taf	কোট	Coat			
+word	Clothes	فُسْتَان	Fustan	জামা	Dress			
+word	Clothes	تَنُّورَة	Tannura	স্কার্ট	Skirt			
+word	Colors	لَوْن	Lawn	রঙ	Colour			
+word	Colors	أَحْمَر	Ahmar	লাল	Red			
+word	Colors	أَزْرَق	Azraq	নীল	Blue			
+word	Colors	أَخْضَر	Akhdar	সবুজ	Green			
+word	Colors	أَصْفَر	Asfar	হলুদ	Yellow			
+word	Colors	أَبْيَض	Abyad	সাদা	White			
+word	Colors	أَسْوَد	Aswad	কালো	Black			
+word	Colors	بُنِّيّ	Bunni	বাদামি	Brown			
+word	Colors	رَمَادِيّ	Ramadi	ধূসর	Grey			
+word	Colors	وَرْدِيّ	Wardi	গোলাপি	Pink			
+word	Colors	بُرْتُقَالِيّ	Burtuqali	কমলা রঙ	Orange (colour)			
+word	Colors	ذَهَبِيّ	Dhahabi	সোনালি	Golden			
+word	Colors	فِضِّيّ	Fiddi	রুপালি	Silver			
+word	Weather	جَوّ	Jaww	আবহাওয়া	Weather			
+word	Weather	حَرَارَة	Harara	তাপমাত্রা	Temperature			
+word	Weather	بَرْد	Bard	ঠান্ডা	Cold (noun)			
+word	Weather	رُطُوبَة	Rutuba	আর্দ্রতা	Humidity			
+word	Weather	غُبَار	Ghubar	ধুলো	Dust			
+word	Weather	ضَبَاب	Dabab	কুয়াশা	Fog			
+word	Weather	عَاصِفَة	Asifa	ঝড়	Storm			
+word	Weather	صَيْف	Sayf	গ্রীষ্ম	Summer			
+word	Weather	شِتَاء	Shita'	শীতকাল	Winter			
+word	Weather	رَبِيع	Rabi'	বসন্ত	Spring			
+word	Weather	خَرِيف	Kharif	শরৎ	Autumn			
+word	Weather	شَمْسِيّ	Shamsi	রৌদ্রোজ্জ্বল	Sunny			
+word	Weather	مُمْطِر	Mumtir	বৃষ্টিময়	Rainy			
+word	School	مَدْرَسَة	Madrasa	স্কুল	School			
+word	School	جَامِعَة	Jami'a	বিশ্ববিদ্যালয়	University			
+word	School	كِتَاب	Kitab	বই	Book			
+word	School	دَفْتَر	Daftar	খাতা	Notebook			
+word	School	قَلَم	Qalam	কলম	Pen			
+word	School	وَرَق	Waraq	কাগজ	Paper			
+word	School	سَبُّورَة	Sabbura	বোর্ড	Board			
+word	School	طَالِب	Talib	ছাত্র	Student (male)			
+word	School	طَالِبَة	Taliba	ছাত্রী	Student (female)			
+word	School	مُعَلِّم	Mu'allim	শিক্ষক	Teacher			
+word	School	دَرْس	Dars	পাঠ	Lesson			
+word	School	اِمْتِحَان	Imtihan	পরীক্ষা	Exam			
+word	School	سُؤَال	Su'al	প্রশ্ন	Question			
+word	School	جَوَاب	Jawab	উত্তর	Answer			
+word	School	لُغَة	Lugha	ভাষা	Language			
+word	School	حَرْف	Harf	অক্ষর	Letter			
+word	School	كَلِمَة	Kalima	শব্দ	Word			
+word	Health	طَبِيب	Tabib	ডাক্তার	Doctor			
+word	Health	مُسْتَشْفَى	Mustashfa	হাসপাতাল	Hospital			
+word	Health	صَيْدَلِيَّة	Saydaliyya	ফার্মেসি	Pharmacy			
+word	Health	دَوَاء	Dawa'	ওষুধ	Medicine			
+word	Health	مَرَض	Marad	অসুখ	Illness			
+word	Health	أَلَم	Alam	ব্যথা	Pain			
+word	Health	حُمَّى	Humma	জ্বর	Fever			
+word	Health	صُدَاع	Suda'	মাথাব্যথা	Headache			
+word	Health	سُعَال	Su'al	কাশি	Cough			
+word	Health	زُكَام	Zukam	সর্দি	Common cold			
+word	Health	جُرْح	Jurh	ক্ষত	Wound			
+word	Health	عِلَاج	Ilaj	চিকিৎসা	Treatment			
+word	Health	مُمَرِّض	Mumarrid	নার্স	Nurse (male)			
+word	Health	صِحَّة	Sihha	স্বাস্থ্য	Health			
+word	Health	تَأْمِين	Ta'min	বীমা	Insurance			
+word	Money	مَال	Mal	টাকা/সম্পদ	Money / wealth			
+word	Money	بَنْك	Bank	ব্যাংক	Bank			
+word	Money	حِسَاب	Hisab	হিসাব	Account			
+word	Money	بِطَاقَة	Bitaqa	কার্ড	Card			
+word	Money	نَقْد	Naqd	নগদ	Cash			
+word	Money	تَحْوِيل	Tahwil	ট্রান্সফার	Transfer			
+word	Money	صَرْف	Sarf	মুদ্রা বিনিময়	Currency exchange			
+word	Money	دَيْن	Dayn	ঋণ	Debt			
+word	Money	قَرْض	Qard	কর্জ	Loan			
+word	Money	فَائِدَة	Fa'ida	সুদ	Interest			
+word	Money	ضَرِيبَة	Dariba	কর	Tax			
+word	Money	إِيجَار	Ijar	ভাড়া	Rent			
+word	Money	مَصْرُوف	Masruf	খরচ	Expense			
+word	Money	تَوْفِير	Tawfir	সঞ্চয়	Saving			
+word	Directions	شَمَال	Shamal	উত্তর	North			
+word	Directions	جَنُوب	Janub	দক্ষিণ	South			
+word	Directions	شَرْق	Sharq	পূর্ব	East			
+word	Directions	غَرْب	Gharb	পশ্চিম	West			
+word	Directions	أَمَام	Amam	সামনে	In front			
+word	Directions	وَرَاء	Wara'	পিছনে	Behind			
+word	Directions	فَوْق	Fawq	উপরে	Above			
+word	Directions	تَحْت	Taht	নিচে	Under			
+word	Directions	بِجَانِب	Bijanib	পাশে	Beside			
+word	Directions	بَيْن	Bayn	মাঝে	Between			
+word	Directions	دَاخِل	Dakhil	ভিতরে	Inside			
+word	Directions	خَارِج	Kharij	বাইরে	Outside			
+word	Directions	طَوَّالِي	Tawwali	সোজা (সৌদি)	Straight ahead (Saudi)			
+word	Directions	إِشَارَة	Ishara	সিগন্যাল	Traffic light / signal			
+word	Directions	تَقَاطُع	Taqatu'	মোড়/চৌরাস্তা	Intersection			
+word	Verbs	يَذْهَبُ	Yadhhab	যাওয়া	To go			
+word	Verbs	يَجِي	Yaji	আসা (সৌদি)	To come (Saudi)			
+word	Verbs	يَأْكُلُ	Ya'kul	খাওয়া	To eat			
+word	Verbs	يَشْرَبُ	Yashrab	পান করা	To drink			
+word	Verbs	يَنَامُ	Yanam	ঘুমানো	To sleep			
+word	Verbs	يَسْتَيْقِظُ	Yastayqiz	জাগা	To wake up			
+word	Verbs	يَعْمَلُ	Ya'mal	কাজ করা	To work			
+word	Verbs	يَتَكَلَّمُ	Yatakallam	বলা	To speak			
+word	Verbs	يَسْمَعُ	Yasma'	শোনা	To hear			
+word	Verbs	يَرَى	Yara	দেখা	To see			
+word	Verbs	يَقْرَأُ	Yaqra'	পড়া	To read			
+word	Verbs	يَكْتُبُ	Yaktub	লেখা	To write			
+word	Verbs	يَشْتَرِي	Yashtari	কেনা	To buy			
+word	Verbs	يَبِيعُ	Yabi'	বিক্রি করা	To sell			
+word	Verbs	يَدْفَعُ	Yadfa'	পরিশোধ করা	To pay			
+word	Verbs	يَفْتَحُ	Yaftah	খোলা	To open			
+word	Verbs	يُغْلِقُ	Yughliq	বন্ধ করা	To close			
+word	Verbs	يَجْلِسُ	Yajlis	বসা	To sit			
+word	Verbs	يَقِفُ	Yaqif	দাঁড়ানো	To stand			
+word	Verbs	يَمْشِي	Yamshi	হাঁটা	To walk			
+word	Verbs	يَجْرِي	Yajri	দৌড়ানো	To run			
+word	Verbs	يُصَلِّي	Yusalli	নামাজ পড়া	To pray			
+word	Verbs	يَغْسِلُ	Yaghsil	ধোয়া	To wash			
+word	Verbs	يُنَظِّفُ	Yunazzif	পরিষ্কার করা	To clean			
+word	Verbs	يَنْتَظِرُ	Yantazir	অপেক্ষা করা	To wait			
+word	Verbs	يَبْحَثُ	Yabhath	খোঁজা	To search			
+word	Verbs	يُسَاعِدُ	Yusa'id	সাহায্য করা	To help			
+word	Verbs	يَعْرِفُ	Ya'rif	জানা	To know			
+word	Verbs	يُرِيدُ	Yurid	চাওয়া	To want			
+word	Verbs	يَحْتَاجُ	Yahtaj	দরকার হওয়া	To need			
+word	Adjectives	جَمِيل	Jamil	সুন্দর	Beautiful			
+word	Adjectives	قَبِيح	Qabih	কুৎসিত	Ugly			
+word	Adjectives	طَوِيل	Tawil	লম্বা	Long / tall			
+word	Adjectives	قَصِير	Qasir	খাটো	Short			
+word	Adjectives	وَاسِع	Wasi'	প্রশস্ত	Wide			
+word	Adjectives	ضَيِّق	Dayyiq	সরু	Narrow			
+word	Adjectives	ثَقِيل	Thaqil	ভারী	Heavy			
+word	Adjectives	خَفِيف	Khafif	হালকা	Light (weight)			
+word	Adjectives	سَرِيع	Sari'	দ্রুত	Fast			
+word	Adjectives	بَطِيء	Bati'	ধীর	Slow			
+word	Adjectives	قَوِيّ	Qawiyy	শক্তিশালী	Strong			
+word	Adjectives	ضَعِيف	Da'if	দুর্বল	Weak			
+word	Adjectives	نَظِيف	Nazif	পরিষ্কার	Clean			
+word	Adjectives	وَسِخ	Wasikh	নোংরা	Dirty			
+word	Adjectives	سَهْل	Sahl	সহজ	Easy			
+word	Adjectives	صَعْب	Sa'b	কঠিন	Difficult			
+word	Adjectives	مُهِمّ	Muhimm	গুরুত্বপূর্ণ	Important			
+word	Adjectives	جَاهِز	Jahiz	প্রস্তুত	Ready			
+word	Adjectives	مَشْغُول	Mashghul	ব্যস্ত	Busy			
+word	Adjectives	فَارِغ	Farigh	খালি	Empty			
+word	Adjectives	مُمْتَلِئ	Mumtali'	ভরা	Full			
+word	Adjectives	سَعِيد	Sa'id	খুশি	Happy			
+word	Adjectives	حَزِين	Hazin	বিষণ্ণ	Sad			
+word	Adjectives	جَائِع	Ja'i'	ক্ষুধার্ত	Hungry			
+word	Adjectives	عَطْشَان	Atshan	তৃষ্ণার্ত	Thirsty			
+phrase	Greetings	السَّلَامُ عَلَيْكُمْ	Assalamu alaikum	আসসালামু আলাইকুম	Peace be upon you	وَعَلَيْكُمُ السَّلَام	Wa alaikum assalam	ওয়ালাইকুম আসসালাম
+phrase	Greetings	كَيْفَ حَالُكَ؟	Kayfa haluka?	তুমি কেমন আছো?	How are you?	أَنَا بِخَيْرٍ، الْحَمْدُ لِلَّه	Ana bikhayr, alhamdulillah	আমি ভালো আছি, আলহামদুলিল্লাহ
+phrase	Greetings	صَبَاحُ الْخَيْر	Sabah al-khayr	শুভ সকাল	Good morning	صَبَاحُ النُّور	Sabah an-nur	শুভ সকাল (উত্তর)
+phrase	Greetings	مَسَاءُ الْخَيْر	Masa al-khayr	শুভ সন্ধ্যা	Good evening	مَسَاءُ النُّور	Masa an-nur	শুভ সন্ধ্যা (উত্তর)
+phrase	Greetings	مَا اسْمُكَ؟	Ma ismuka?	তোমার নাম কী?	What is your name?	اِسْمِي مُحَمَّد	Ismi Mohammad	আমার নাম মোহাম্মদ
+phrase	Greetings	أَنَا مِنْ بَنْغْلَادِيش	Ana min Bangladesh	আমি বাংলাদেশ থেকে এসেছি	I am from Bangladesh			
+phrase	Greetings	تَشَرَّفْنَا	Tasharrafna	পরিচিত হয়ে খুশি হলাম	Nice to meet you			
+phrase	Greetings	شُكْرًا لَكَ	Shukran laka	তোমাকে ধন্যবাদ	Thank you	عَفْوًا	Afwan	স্বাগতম
+phrase	Greetings	آسِف	Asif	দুঃখিত	Sorry			
+phrase	Greetings	إِلَى اللِّقَاء	Ila al-liqa	আবার দেখা হবে	See you again			
+phrase	Greetings	مَعَ السَّلَامَة	Ma'a as-salama	বিদায়	Goodbye			
+phrase	Greetings	أَهْلًا وَسَهْلًا	Ahlan wa sahlan	স্বাগতম	Welcome			
+phrase	Greetings	إِنْ شَاءَ الله	In sha Allah	ইনশাআল্লাহ	God willing			
+phrase	Shop	كَمْ هَذَا؟	Kam hadha?	এটার দাম কত?	How much is this?			
+phrase	Shop	أَبْغَى هَذَا	Abgha hadha	আমি এটা চাই	I want this (Saudi)			
+phrase	Shop	غَالِي جِدًّا	Ghali jiddan	খুব দামি	Too expensive			
+phrase	Shop	هَلْ يُوجَدُ أَرْخَص؟	Hal yujad arkhas?	আরো সস্তা আছে কি?	Is there cheaper?			
+phrase	Shop	أَعْطِنِي كِيلُو	A'tini kilo	আমাকে এক কেজি দাও	Give me one kilo			
+phrase	Shop	أَيْنَ الْمَحَلّ؟	Ayna al-mahall?	দোকান কোথায়?	Where is the shop?			
+phrase	Shop	هَلْ تَقْبَلُ الْبِطَاقَة؟	Hal taqbal al-bitaqa?	কার্ড চলবে কি?	Do you accept card?			
+phrase	Shop	أُرِيدُ كِيسًا	Uridu kisan	আমি একটি ব্যাগ চাই	I want a bag			
+phrase	Shop	هَذَا كَثِير	Hadha kathir	এটা বেশি	This is a lot			
+phrase	Shop	قَلِّلِ السِّعْر	Qallil as-si'r	দাম কমাও	Reduce the price			
+phrase	Shop	سَأَشْتَرِي هَذَا	Sa-ashtari hadha	আমি এটা কিনব	I will buy this			
+phrase	Shop	أَيْنَ الْخَزِينَة؟	Ayna al-khazina?	ক্যাশ কোথায়?	Where is the cashier?			
+phrase	Shop	عِنْدَكَ حَلِيب؟	Indaka halib?	তোমার কাছে দুধ আছে?	Do you have milk?			
+phrase	Work	أَنَا أَعْمَلُ هُنَا	Ana a'malu huna	আমি এখানে কাজ করি	I work here			
+phrase	Work	مَتَى يَبْدَأُ الْعَمَل؟	Mata yabda al-amal?	কাজ কখন শুরু?	When does work start?			
+phrase	Work	اِنْتَهَى الْعَمَل	Intaha al-amal	কাজ শেষ	Work is finished			
+phrase	Work	أَحْتَاجُ إِجَازَة	Ahtaju ijaza	আমার ছুটি দরকার	I need leave			
+phrase	Work	أَنَا تَعْبَان	Ana ta'ban	আমি ক্লান্ত	I am tired			
+phrase	Work	سَاعِدْنِي مِنْ فَضْلِكَ	Sa'idni min fadlik	দয়া করে সাহায্য করো	Please help me			
+phrase	Work	هَذَا خَطَر	Hadha khatar	এটা বিপজ্জনক	This is dangerous			
+phrase	Work	أَغْلِقِ الْمَاء	Aghliq al-ma	পানি বন্ধ করো	Close the water			
+phrase	Work	اِفْتَحِ الْبَاب	Iftah al-bab	দরজা খোলো	Open the door			
+phrase	Work	أَيْنَ الْمُدِير؟	Ayna al-mudir?	ম্যানেজার কোথায়?	Where is the manager?			
+phrase	Work	فَهِمْتُ	Fahimtu	আমি বুঝেছি	I understood			
+phrase	Work	لَمْ أَفْهَمْ	Lam afham	আমি বুঝিনি	I did not understand			
+phrase	Work	تَكَلَّمْ بِبُطْء	Takallam bibut'	আস্তে বলো	Speak slowly			
+phrase	Taxi	أَيْنَ تَذْهَب؟	Ayna tadhhab?	কোথায় যাবে?	Where are you going?			
+phrase	Taxi	خُذْنِي إِلَى هُنَا	Khudhni ila huna	আমাকে এখানে নিয়ে যাও	Take me here			
+phrase	Taxi	قِفْ هُنَا	Qif huna	এখানে থামো	Stop here			
+phrase	Taxi	اِمْشِ طَوَّالِي	Imshi tawwali	সোজা যাও (সৌদি)	Go straight (Saudi)			
+phrase	Taxi	لُفَّ يَمِين	Luff yamin	ডানে ঘোরো	Turn right			
+phrase	Taxi	لُفَّ يَسَار	Luff yasar	বামে ঘোরো	Turn left			
+phrase	Taxi	كَمْ الْأُجْرَة؟	Kam al-ujra?	ভাড়া কত?	How much is the fare?			
+phrase	Taxi	بِسُرْعَة مِنْ فَضْلِكَ	Bisur'a min fadlik	দয়া করে তাড়াতাড়ি	Quickly please			
+phrase	Taxi	أَنَا مُسْتَعْجِل	Ana musta'jil	আমি তাড়াহুড়ায় আছি	I am in a hurry			
+phrase	Taxi	هَذَا الْعُنْوَان	Hadha al-unwan	এই ঠিকানা	This address			
+phrase	Taxi	قَرِيب مِنْ هُنَا؟	Qarib min huna?	এখান থেকে কাছে?	Near from here?			
+phrase	Taxi	اِنْتَظِرْنِي قَلِيلًا	Intazirni qalilan	একটু অপেক্ষা করো	Wait for me a little			
+phrase	Taxi	وَصَلْنَا	Wasalna	আমরা পৌঁছেছি	We arrived			
+phrase	Food	أُرِيدُ مَاءً	Uridu ma'an	আমি পানি চাই	I want water			
+phrase	Food	أَنَا جَوْعَان	Ana jaw'an	আমি ক্ষুধার্ত	I am hungry			
+phrase	Food	أَنَا عَطْشَان	Ana atshan	আমি তৃষ্ণার্ত	I am thirsty			
+phrase	Food	مَاذَا تُرِيد؟	Madha turid?	তুমি কী চাও?	What do you want?			
+phrase	Food	أَبْغَى شَاي	Abgha shay	আমি চা চাই	I want tea (Saudi)			
+phrase	Food	بِدُونِ سُكَّر	Bidun sukkar	চিনি ছাড়া	Without sugar			
+phrase	Food	حَارّ جِدًّا	Harr jiddan	খুব ঝাল/গরম	Very spicy/hot			
+phrase	Food	لَذِيذ	Ladhidh	সুস্বাদু	Delicious			
+phrase	Food	الْحِسَاب مِنْ فَضْلِكَ	Al-hisab min fadlik	বিল দাও দয়া করে	The bill please			
+phrase	Food	أَيْنَ الْمَطْعَم؟	Ayna al-mat'am?	রেস্টুরেন্ট কোথায়?	Where is the restaurant?			
+phrase	Food	كُلْ بِالْعَافِيَة	Kul bil-afiya	ভালো করে খাও	Eat well / enjoy			
+phrase	Food	شَبِعْتُ	Shabi'tu	আমি পেট ভরেছি	I am full			
+phrase	Food	عَصِير بُرْتُقَال	Asir burtuqal	কমলার জুস	Orange juice			
+phrase	Time	كَمِ السَّاعَة؟	Kam as-sa'a?	কয়টা বাজে?	What time is it?			
+phrase	Time	الآن	Al-an	এখন	Now			
+phrase	Time	بَعْدَ قَلِيل	Ba'da qalil	একটু পরে	After a little			
+phrase	Time	غَدًا صَبَاحًا	Ghadan sabahan	আগামীকাল সকালে	Tomorrow morning			
+phrase	Time	فِي اللَّيْل	Fi al-layl	রাতে	At night			
+phrase	Time	كُلَّ يَوْم	Kulla yawm	প্রতিদিন	Every day			
+phrase	Time	يَوْمَ الْجُمُعَة	Yawm al-jumu'a	শুক্রবার	Friday			
+phrase	Time	تَأَخَّرْتُ	Ta'akhkhartu	আমি দেরি করেছি	I am late			
+phrase	Time	بَكِّر	Bakkir	তাড়াতাড়ি করো	Be early			
+phrase	Time	مَتَى؟	Mata?	কখন?	When?			
+phrase	Time	قَبْلَ سَاعَة	Qabla sa'a	এক ঘণ্টা আগে	An hour ago			
+phrase	Time	بَعْدَ سَاعَة	Ba'da sa'a	এক ঘণ্টা পরে	After an hour			
+phrase	Time	وَقْتُ الصَّلَاة	Waqt as-sala	নামাজের সময়	Prayer time			
+phrase	Help	سَاعِدْنِي	Sa'idni	আমাকে সাহায্য করো	Help me			
+phrase	Help	أَيْنَ الْمُسْتَشْفَى؟	Ayna al-mustashfa?	হাসপাতাল কোথায়?	Where is the hospital?			
+phrase	Help	أَنَا مَرِيض	Ana marid	আমি অসুস্থ	I am sick			
+phrase	Help	عِنْدِي أَلَم	Indi alam	আমার ব্যথা আছে	I have pain			
+phrase	Help	اِتَّصِلْ بِالطَّبِيب	Ittasil bit-tabib	ডাক্তারকে ফোন করো	Call the doctor			
+phrase	Help	أَيْنَ الصَّيْدَلِيَّة؟	Ayna as-saydaliya?	ফার্মেসি কোথায়?	Where is the pharmacy?			
+phrase	Help	ضَاعَ هَاتِفِي	Da'a hatifi	আমার ফোন হারিয়েছে	I lost my phone			
+phrase	Help	أَيْنَ الْمَسْجِد؟	Ayna al-masjid?	মসজিদ কোথায়?	Where is the mosque?			
+phrase	Help	أَيْنَ الْحَمَّام؟	Ayna al-hammam?	বাথরুম কোথায়?	Where is the bathroom?			
+phrase	Help	لَا أَعْرِف	La a'rif	আমি জানি না	I don't know			
+phrase	Help	أَعْرِف	A'rif	আমি জানি	I know			
+phrase	Help	كَرِّرْ مِنْ فَضْلِكَ	Karrir min fadlik	আবার বলো দয়া করে	Repeat please			
+phrase	Help	مَاذَا تَقُول؟	Madha taqul?	তুমি কী বলছো?	What are you saying?			
+phrase	Daily	كَيْفَ الشُّغْل؟	Kayf ash-shughl?	কাজ কেমন? (সৌদি)	How is work? (Saudi)			
+phrase	Daily	تَمَام	Tamam	ঠিক আছে	Okay / fine			
+phrase	Daily	طَيِّب	Tayyib	ভালো/আচ্ছা	Good / okay			
+phrase	Daily	يَلَّا	Yalla	চলো	Let's go			
+phrase	Daily	خَلَاص	Khalas	শেষ/যথেষ্ট	Done / enough			
+phrase	Daily	بَسّ	Bass	শুধু/যথেষ্ট	Only / enough			
+phrase	Daily	شُوَيّ	Shuwayy	একটু (সৌদি)	A little (Saudi)			
+phrase	Daily	وَاجِد	Wajid	অনেক (সৌদি)	A lot (Saudi)			
+phrase	Daily	زَيْن	Zayn	ভালো (সৌদি)	Good (Saudi)			
+phrase	Daily	مَا فِي مُشْكِلَة	Ma fi mushkila	কোনো সমস্যা নেই	No problem			
+phrase	Daily	إِيش هَذَا؟	Ish hadha?	এটা কী? (সৌদি)	What is this? (Saudi)			
+phrase	Daily	لِيش؟	Lish?	কেন? (সৌদি)	Why? (Saudi)			
+phrase	Daily	مَتَى تِجِي؟	Mata tiji?	কখন আসবে? (সৌদি)	When will you come? (Saudi)			
+phrase	Greetings	كَيْفَ الْعَمَل؟	Kayf al-amal?	কাজ কেমন চলছে?	How is work?			
+phrase	Greetings	أَيْنَ تَسْكُن؟	Ayna taskun?	তুমি কোথায় থাকো?	Where do you live?	أَسْكُنُ قَرِيبًا مِنْ هُنَا	Askun qariban min huna	আমি এখান থেকে কাছে থাকি
+phrase	Greetings	مِنْ أَيْنَ أَنْتَ؟	Min ayna anta?	তুমি কোথা থেকে এসেছো?	Where are you from?			
+phrase	Greetings	كَمْ عُمْرُكَ؟	Kam umruka?	তোমার বয়স কত?	How old are you?			
+phrase	Greetings	هَلْ أَنْتَ مُتَزَوِّج؟	Hal anta mutazawwij?	তুমি কি বিবাহিত?	Are you married?			
+phrase	Greetings	بَارَكَ اللهُ فِيكَ	Barakallahu fik	আল্লাহ তোমাকে বরকত দিন	May Allah bless you	وَفِيكَ بَارَكَ الله	Wa fika barakallah	তোমাকেও আল্লাহ বরকত দিন
+phrase	Greetings	جَزَاكَ اللهُ خَيْرًا	Jazakallahu khayran	আল্লাহ তোমাকে উত্তম প্রতিদান দিন	May Allah reward you	وَإِيَّاكَ	Wa iyyak	তোমাকেও
+phrase	Greetings	تَفَضَّلْ	Tafaddal	অনুগ্রহ করে নিন / আসুন	Please, go ahead			
+phrase	Greetings	لَا بَأْس	La bas	কোনো সমস্যা নেই	No problem / it's fine			
+phrase	Greetings	اِعْذِرْنِي	I-dhirni	আমাকে মাফ করুন	Excuse me			
+phrase	Greetings	أَرَاكَ غَدًا	Araka ghadan	কাল দেখা হবে	See you tomorrow			
+phrase	Greetings	تُصْبِحُ عَلَى خَيْر	Tusbih ala khayr	শুভ রাত্রি	Good night	وَأَنْتَ مِنْ أَهْلِ الْخَيْر	Wa anta min ahl al-khayr	তোমারও শুভ রাত্রি
+phrase	Daily	أَسْتَيْقِظُ بَاكِرًا	Astayqiz bakiran	আমি ভোরে ঘুম থেকে উঠি	I wake up early			
+phrase	Daily	أَغْسِلُ وَجْهِي	Aghsil wajhi	আমি মুখ ধুই	I wash my face			
+phrase	Daily	أُصَلِّي الْفَجْر	Usalli al-fajr	আমি ফজরের নামাজ পড়ি	I pray Fajr			
+phrase	Daily	أَذْهَبُ إِلَى الْعَمَل	Adhhab ila al-amal	আমি কাজে যাই	I go to work			
+phrase	Daily	أَرْجِعُ إِلَى الْبَيْت	Arji ila al-bayt	আমি বাসায় ফিরি	I return home			
+phrase	Daily	أَنَامُ مُبَكِّرًا	Anam mubakkiran	আমি তাড়াতাড়ি ঘুমাই	I sleep early			
+phrase	Daily	أَغْسِلُ مَلَابِسِي	Aghsil malabisi	আমি আমার কাপড় ধুই	I wash my clothes			
+phrase	Daily	أُنَظِّفُ الْغُرْفَة	Unazzif al-ghurfa	আমি ঘর পরিষ্কার করি	I clean the room			
+phrase	Daily	الْجَوُّ حَارّ الْيَوْم	Al-jaww harr al-yawm	আজ আবহাওয়া গরম	The weather is hot today			
+phrase	Daily	الْجَوُّ بَارِد	Al-jaww barid	আবহাওয়া ঠান্ডা	The weather is cold			
+phrase	Daily	هُنَاكَ غُبَار	Hunaka ghubar	ধুলো আছে	There is dust			
+phrase	Daily	أَحْتَاجُ مَاءً بَارِدًا	Ahtaj ma-an baridan	আমার ঠান্ডা পানি দরকার	I need cold water			
+phrase	Daily	شَغِّلِ الْمُكَيِّف	Shaghghil al-mukayyif	এসি চালু করো	Turn on the AC			
+phrase	Daily	أَطْفِئِ النُّور	Atfi an-nur	বাতি বন্ধ করো	Turn off the light			
+phrase	Daily	اِفْتَحِ النَّافِذَة	Iftah an-nafidha	জানালা খোলো	Open the window			
+phrase	Daily	أَغْلِقِ الْبَاب	Aghliq al-bab	দরজা বন্ধ করো	Close the door			
+phrase	Daily	هَاتِفِي بِدُونِ شَحْن	Hatifu bidun shahn	আমার ফোনে চার্জ নেই	My phone has no charge			
+phrase	Daily	أَيْنَ الشَّاحِن؟	Ayna ash-shahin?	চার্জার কোথায়?	Where is the charger?			
+phrase	Daily	لَا يُوجَدُ إِنْتَرْنِت	La yujad internet	ইন্টারনেট নেই	There is no internet			
+phrase	Daily	سَأَتَّصِلُ بِكَ	Sa-attasil bik	আমি তোমাকে ফোন করব	I will call you			
+phrase	Shop	عِنْدَكَ خُبْز؟	Indak khubz?	তোমার কাছে রুটি আছে?	Do you have bread?			
+phrase	Shop	عِنْدَكَ بَيْض؟	Indak bayd?	ডিম আছে?	Do you have eggs?			
+phrase	Shop	أَبْغَى أَرُزّ	Abgha aruzz	আমি চাল চাই	I want rice			
+phrase	Shop	أَبْغَى دَجَاج	Abgha dajaj	আমি মুরগি চাই	I want chicken			
+phrase	Shop	أَبْغَى سَمَك	Abgha samak	আমি মাছ চাই	I want fish			
+phrase	Shop	كَمْ كِيلُو؟	Kam kilo?	কেজি কত?	How much per kilo?			
+phrase	Shop	نِصْف كِيلُو	Nisf kilo	আধা কেজি	Half a kilo			
+phrase	Shop	أَعْطِنِي كِيسَيْن	A-tini kisayn	আমাকে দুটি ব্যাগ দাও	Give me two bags			
+phrase	Shop	هَذَا جَدِيد؟	Hadha jadid?	এটা কি নতুন?	Is this new?			
+phrase	Shop	عِنْدَكَ أَصْغَر؟	Indak asghar?	ছোটটা আছে?	Do you have a smaller one?			
+phrase	Shop	عِنْدَكَ أَكْبَر؟	Indak akbar?	বড়টা আছে?	Do you have a bigger one?			
+phrase	Shop	أَبْغَى لَوْنًا آخَر	Abgha lawnan akhar	আমি অন্য রঙ চাই	I want another colour			
+phrase	Shop	هَلْ يُمْكِنُ التَّبْدِيل؟	Hal yumkin at-tabdil?	বদলানো যাবে কি?	Can I exchange it?			
+phrase	Shop	أَيْنَ قِسْمُ الْخُضَار؟	Ayna qism al-khudar?	সবজির বিভাগ কোথায়?	Where is the vegetable section?			
+phrase	Shop	أَيْنَ قِسْمُ اللَّحْم؟	Ayna qism al-lahm?	মাংসের বিভাগ কোথায়?	Where is the meat section?			
+phrase	Shop	أَدْفَعُ نَقْدًا	Adfa naqdan	আমি নগদে দেব	I will pay cash			
+phrase	Shop	أَدْفَعُ بِالْبِطَاقَة	Adfa bil-bitaqa	আমি কার্ডে দেব	I will pay by card			
+phrase	Shop	بَقِيَ لِي بَاقِي	Baqiya li baqi	আমার বাকি টাকা ফেরত পাওনা	I have change due			
+phrase	Shop	هَلِ الْمَحَلُّ مَفْتُوح؟	Hal al-mahall maftuh?	দোকান কি খোলা?	Is the shop open?			
+phrase	Shop	مَتَى يُغْلَقُ الْمَحَلّ؟	Mata yughlaq al-mahall?	দোকান কখন বন্ধ হয়?	When does the shop close?			
+phrase	Work	مَا هُوَ عَمَلُكَ؟	Ma huwa amaluka?	তোমার কাজ কী?	What is your job?			
+phrase	Work	أَنَا فَنِّيّ	Ana fanni	আমি একজন টেকনিশিয়ান	I am a technician			
+phrase	Work	أَعْمَلُ فِي الزِّرَاعَة	A-mal fiz-zira-a	আমি কৃষি কাজে আছি	I work in agriculture			
+phrase	Work	اِبْدَأِ الْعَمَل	Ibda al-amal	কাজ শুরু করো	Start the work			
+phrase	Work	أَوْقِفِ الْعَمَل	Awqif al-amal	কাজ বন্ধ করো	Stop the work			
+phrase	Work	اِنْتَبِهْ	Intabih	সাবধান	Be careful			
+phrase	Work	اِلْبَسِ الْخُوذَة	Ilbas al-khudha	হেলমেট পরো	Wear the helmet			
+phrase	Work	اِلْبَسِ الْقُفَّازَات	Ilbas al-quffazat	গ্লাভস পরো	Wear the gloves			
+phrase	Work	أَيْنَ الْأَدَوَات؟	Ayna al-adawat?	যন্ত্রপাতি কোথায়?	Where are the tools?			
+phrase	Work	أَحْتَاجُ مِفْتَاحًا	Ahtaj miftahan	আমার একটি রেঞ্চ দরকার	I need a wrench			
+phrase	Work	الْمُحَرِّكُ لَا يَعْمَل	Al-muharrik la ya-mal	মোটর চলছে না	The motor is not working			
+phrase	Work	الْمَضَخَّةُ تَعْمَل	Al-madakhkha ta-mal	পাম্প চলছে	The pump is working			
+phrase	Work	لَا يُوجَدُ مَاء	La yujad ma	পানি নেই	There is no water			
+phrase	Work	ضَغْطُ الْمَاءِ ضَعِيف	Daght al-ma da-if	পানির চাপ কম	Water pressure is low			
+phrase	Work	الْخَزَّانُ مُمْتَلِئ	Al-khazzan mumtali	ট্যাংক ভরা	The tank is full			
+phrase	Work	الْخَزَّانُ فَارِغ	Al-khazzan farigh	ট্যাংক খালি	The tank is empty			
+phrase	Work	اِفْحَصِ الْكَهْرَبَاء	Ifhas al-kahraba	বিদ্যুৎ পরীক্ষা করো	Check the electricity			
+phrase	Work	قَطْعُ الْكَهْرَبَاء	Qat al-kahraba	বিদ্যুৎ বন্ধ করো	Cut the power			
+phrase	Work	أَصْلِحْ هَذَا	Aslih hadha	এটা মেরামত করো	Fix this			
+phrase	Work	اِنْتَهَيْتُ مِنَ الْعَمَل	Intahaytu min al-amal	আমি কাজ শেষ করেছি	I finished the work			
+phrase	Work	مَتَى الرَّاتِب؟	Mata ar-ratib?	বেতন কখন?	When is the salary?			
+phrase	Work	أَحْتَاجُ يَوْمَ إِجَازَة	Ahtaj yawm ijaza	আমার একদিন ছুটি দরকার	I need a day off			
+phrase	Work	سَأَغِيبُ غَدًا	Sa-aghib ghadan	আমি কাল অনুপস্থিত থাকব	I will be absent tomorrow			
+phrase	Work	عِنْدِي مُوَاعَدَة	Indi mawa-ada	আমার একটি অ্যাপয়েন্টমেন্ট আছে	I have an appointment			
+phrase	Taxi	أَبْغَى سَيَّارَة	Abgha sayyara	আমি একটি গাড়ি চাই	I want a car			
+phrase	Taxi	خُذْنِي إِلَى الْمَطَار	Khudhni ila al-matar	আমাকে বিমানবন্দরে নিয়ে যাও	Take me to the airport			
+phrase	Taxi	خُذْنِي إِلَى السُّوق	Khudhni ila as-suq	আমাকে বাজারে নিয়ে যাও	Take me to the market			
+phrase	Taxi	خُذْنِي إِلَى الْمُسْتَشْفَى	Khudhni ila al-mustashfa	আমাকে হাসপাতালে নিয়ে যাও	Take me to the hospital			
+phrase	Taxi	هَذَا هُوَ الطَّرِيق	Hadha huwa at-tariq	এটাই রাস্তা	This is the road			
+phrase	Taxi	الطَّرِيقُ خَطَأ	At-tariq khata	রাস্তা ভুল	The road is wrong			
+phrase	Taxi	اِمْشِ عَلَى مَهْلِك	Imshi ala mahlik	ধীরে চালাও	Drive slowly			
+phrase	Taxi	لَا تُسْرِعْ	La tusri	দ্রুত চালিয়ো না	Do not speed			
+phrase	Taxi	قِفْ عِنْدَ الْإِشَارَة	Qif ind al-ishara	সিগন্যালে থামো	Stop at the signal			
+phrase	Taxi	بَعْدَ الْإِشَارَة	Ba-d al-ishara	সিগন্যালের পরে	After the signal			
+phrase	Taxi	قَبْلَ الْجِسْر	Qabl al-jisr	ব্রিজের আগে	Before the bridge			
+phrase	Taxi	عِنْدَ الْمَسْجِد	Ind al-masjid	মসজিদের কাছে	Near the mosque			
+phrase	Taxi	اِنْتَظِرْ هُنَا	Intazir huna	এখানে অপেক্ষা করো	Wait here			
+phrase	Taxi	سَأَرْجِعُ بَعْدَ خَمْسِ دَقَائِق	Sa-arji ba-d khams daqa-iq	আমি পাঁচ মিনিট পর ফিরব	I will return in five minutes			
+phrase	Taxi	كَمْ يَبْعُد؟	Kam yab-ud?	কত দূর?	How far is it?			
+phrase	Taxi	هَلْ هُوَ بَعِيد؟	Hal huwa ba-id?	এটা কি দূরে?	Is it far?			
+phrase	Taxi	نَسِيتُ حَقِيبَتِي	Nasitu haqibati	আমি আমার ব্যাগ ভুলে গেছি	I forgot my bag			
+phrase	Taxi	شَغِّلِ الْعَدَّاد	Shaghghil al-addad	মিটার চালু করো	Turn on the meter			
+phrase	Food	مَاذَا عِنْدَكُمُ الْيَوْم؟	Madha indakum al-yawm?	আজ তোমাদের কাছে কী আছে?	What do you have today?			
+phrase	Food	أَبْغَى كَبْسَة دَجَاج	Abgha kabsat dajaj	আমি চিকেন কাবসা চাই	I want chicken kabsa			
+phrase	Food	أَبْغَى بِرْيَانِي	Abgha biryani	আমি বিরিয়ানি চাই	I want biryani			
+phrase	Food	بِدُونِ فِلْفِل	Bidun filfil	মরিচ ছাড়া	Without chilli			
+phrase	Food	قَلِيل مِنَ الْمِلْح	Qalil min al-milh	অল্প লবণ	A little salt			
+phrase	Food	أَبْغَى قَهْوَة	Abgha qahwa	আমি কফি চাই	I want coffee			
+phrase	Food	أَبْغَى عَصِير	Abgha asir	আমি জুস চাই	I want juice			
+phrase	Food	أَبْغَى حَلِيب	Abgha halib	আমি দুধ চাই	I want milk			
+phrase	Food	هَلِ الطَّعَامُ جَاهِز؟	Hal at-ta-am jahiz?	খাবার কি তৈরি?	Is the food ready?			
+phrase	Food	كَمْ يَأْخُذُ مِنَ الْوَقْت؟	Kam ya-khudh min al-waqt?	কত সময় লাগবে?	How long will it take?			
+phrase	Food	لِلْخَارِج مِنْ فَضْلِكَ	Lil-kharij min fadlik	পার্সেল করে দিন	Takeaway, please			
+phrase	Food	سَآكُلُ هُنَا	Sa-akul huna	আমি এখানে খাব	I will eat here			
+phrase	Food	أَعْطِنِي مِلْعَقَة	A-tini mil-aqa	আমাকে একটি চামচ দাও	Give me a spoon			
+phrase	Food	أَعْطِنِي صَحْنًا	A-tini sahnan	আমাকে একটি প্লেট দাও	Give me a plate			
+phrase	Food	أَبْغَى مَاءً آخَر	Abgha ma-an akhar	আমি আরেকটি পানি চাই	I want another water			
+phrase	Food	الطَّعَامُ لَذِيذ جِدًّا	At-ta-am ladhidh jiddan	খাবার খুব মজার	The food is very tasty			
+phrase	Food	أَنَا صَائِم	Ana sa-im	আমি রোজা রেখেছি	I am fasting			
+phrase	Food	مَتَى الْإِفْطَار؟	Mata al-iftar?	ইফতার কখন?	When is iftar?			
+phrase	Time	مَا هُوَ الْيَوْم؟	Ma huwa al-yawm?	আজ কী বার?	What day is today?			
+phrase	Time	فِي الصَّبَاح	Fis-sabah	সকালে	In the morning			
+phrase	Time	بَعْدَ الظُّهْر	Ba-d az-zuhr	দুপুরের পর	In the afternoon			
+phrase	Time	فِي الْمَسَاء	Fil-masa	সন্ধ্যায়	In the evening			
+phrase	Time	مُنْتَصَفُ اللَّيْل	Muntasaf al-layl	মধ্যরাত	Midnight			
+phrase	Time	بَعْدَ أُسْبُوع	Ba-d usbu	এক সপ্তাহ পর	After a week			
+phrase	Time	الشَّهْرُ الْقَادِم	Ash-shahr al-qadim	আগামী মাস	Next month			
+phrase	Time	أَمْس	Ams	গতকাল	Yesterday			
+phrase	Time	الْيَوْم	Al-yawm	আজ	Today			
+phrase	Time	غَدًا	Ghadan	আগামীকাল	Tomorrow			
+phrase	Time	فِي أَيِّ سَاعَة؟	Fi ayy sa-a?	কয়টায়?	At what time?			
+phrase	Time	عِنْدِي وَقْت	Indi waqt	আমার সময় আছে	I have time			
+phrase	Health	أَحْتَاجُ طَبِيبًا	Ahtaj tabiban	আমার ডাক্তার দরকার	I need a doctor			
+phrase	Health	عِنْدِي حُمَّى	Indi humma	আমার জ্বর আছে	I have a fever			
+phrase	Health	عِنْدِي صُدَاع	Indi suda	আমার মাথাব্যথা আছে	I have a headache			
+phrase	Health	بَطْنِي يُؤْلِمُنِي	Batni yu-limuni	আমার পেট ব্যথা করছে	My stomach hurts			
+phrase	Health	ظَهْرِي يُؤْلِمُنِي	Zahri yu-limuni	আমার পিঠ ব্যথা করছে	My back hurts			
+phrase	Health	أَشْعُرُ بِالدُّوَار	Ash-ur bid-duwar	আমার মাথা ঘুরছে	I feel dizzy			
+phrase	Health	عِنْدِي سُعَال	Indi su-al	আমার কাশি আছে	I have a cough			
+phrase	Health	عِنْدِي زُكَام	Indi zukam	আমার সর্দি আছে	I have a cold			
+phrase	Health	جُرِحَتْ يَدِي	Jurihat yadi	আমার হাত কেটে গেছে	My hand is cut			
+phrase	Health	أَحْتَاجُ دَوَاء	Ahtaj dawa	আমার ওষুধ দরকার	I need medicine			
+phrase	Health	كَمْ مَرَّةً فِي الْيَوْم؟	Kam marratan fil-yawm?	দিনে কয়বার?	How many times a day?			
+phrase	Health	بَعْدَ الْأَكْل	Ba-d al-akl	খাওয়ার পর	After food			
+phrase	Health	قَبْلَ الْأَكْل	Qabl al-akl	খাওয়ার আগে	Before food			
+phrase	Health	عِنْدِي حَسَاسِيَّة	Indi hasasiyya	আমার অ্যালার্জি আছে	I have an allergy			
+phrase	Health	عِنْدِي سُكَّرِيّ	Indi sukkari	আমার ডায়াবেটিস আছে	I have diabetes			
+phrase	Health	ضَغْطِي مُرْتَفِع	Daghti murtafi	আমার প্রেসার বেশি	My blood pressure is high			
+phrase	Health	أَيْنَ قِسْمُ الطَّوَارِئ؟	Ayna qism at-tawari?	জরুরি বিভাগ কোথায়?	Where is the emergency department?			
+phrase	Health	أَحْتَاجُ إِجَازَةً مَرَضِيَّة	Ahtaj ijazatan maradiyya	আমার অসুস্থতার ছুটি দরকার	I need sick leave			
+phrase	Health	هَلْ عِنْدَكَ تَأْمِين؟	Hal indak ta-min?	তোমার কি বীমা আছে?	Do you have insurance?			
+phrase	Health	أَشْعُرُ بِتَحَسُّن	Ash-ur bitahassun	আমি ভালো বোধ করছি	I feel better			
+phrase	Emergency	النَّجْدَة	An-najda	বাঁচাও / সাহায্য	Help! (emergency)			
+phrase	Emergency	اِتَّصِلْ بِالشُّرْطَة	Ittasil bish-shurta	পুলিশকে ফোন করো	Call the police			
+phrase	Emergency	اِتَّصِلْ بِالْإِسْعَاف	Ittasil bil-is-af	অ্যাম্বুলেন্স ডাকো	Call an ambulance			
+phrase	Emergency	هُنَاكَ حَرِيق	Hunaka hariq	আগুন লেগেছে	There is a fire			
+phrase	Emergency	هُنَاكَ حَادِث	Hunaka hadith	দুর্ঘটনা ঘটেছে	There is an accident			
+phrase	Emergency	رَجُلٌ مُصَاب	Rajulun musab	একজন লোক আহত	A man is injured			
+phrase	Emergency	اِبْتَعِدْ عَنِ الْخَطَر	Ibta-id an al-khatar	বিপদ থেকে দূরে থাকো	Stay away from danger			
+phrase	Emergency	أَخْرِجُوا بِسُرْعَة	Akhriju bisur-a	দ্রুত বের হয়ে যাও	Get out quickly			
+phrase	Emergency	أَيْنَ مَخْرَجُ الطَّوَارِئ؟	Ayna makhraj at-tawari?	জরুরি বের হওয়ার পথ কোথায়?	Where is the emergency exit?			
+phrase	Emergency	ضَاعَتْ حَقِيبَتِي	Da-at haqibati	আমার ব্যাগ হারিয়ে গেছে	My bag is lost			
+phrase	Emergency	ضَاعَ جَوَازِي	Da-a jawazi	আমার পাসপোর্ট হারিয়ে গেছে	My passport is lost			
+phrase	Emergency	سُرِقَ هَاتِفِي	Suriqa hatifi	আমার ফোন চুরি হয়েছে	My phone was stolen			
+phrase	Emergency	أَحْتَاجُ مُتَرْجِمًا	Ahtaj mutarjiman	আমার একজন দোভাষী দরকার	I need a translator			
+phrase	Emergency	أَنَا لَا أَتَكَلَّمُ الْعَرَبِيَّةَ جَيِّدًا	Ana la atakallam al-arabiyya jayyidan	আমি ভালো আরবি বলতে পারি না	I do not speak Arabic well			
+phrase	Emergency	اِكْتُبْهُ مِنْ فَضْلِكَ	Uktubhu min fadlik	অনুগ্রহ করে লিখে দাও	Write it, please			
+phrase	Emergency	أَيْنَ السَّفَارَة؟	Ayna as-safara?	দূতাবাস কোথায়?	Where is the embassy?			
+phrase	Greetings	هَلَا وَالله	Hala wallah	হ্যালো / স্বাগতম	Hi there (warm Saudi)	هَلَا فِيك	Hala fik	হ্যালো, তোমাকেও
+phrase	Greetings	كَيْفَك الْيَوْم؟	Kayfak al-yawm?	আজ তুমি কেমন আছো?	How are you today?	تَمَام، الْحَمْدُ لِلَّه	Tamam, alhamdulillah	ভালো আছি, আলহামদুলিল্লাহ
+phrase	Greetings	وَشْ عُلُومَك؟	Wash ulumak?	কী খবর?	What's new? (Saudi)	الْعُلُوم زَيْنَة، الْحَمْدُ لِلَّه	Al-ulum zayna, alhamdulillah	খবর ভালো, আলহামদুলিল্লাহ
+phrase	Greetings	إِيشْ أَخْبَارَك؟	Ish akhbarak?	তোমার খবর কী?	How are things with you?	بِخَيْر، الْحَمْدُ لِلَّه	Bikhayr, alhamdulillah	ভালো আছি, আলহামদুলিল্লাহ
+phrase	Greetings	الله يَحْفَظَك	Allah yahfazak	আল্লাহ তোমাকে হেফাজত করুন	May Allah protect you	وَيَحْفَظَك	Wa yahfazak	তোমাকেও হেফাজত করুন
+phrase	Greetings	الله يَعْطِيك الْعَافِيَة	Allah ya'tik al-afiya	আল্লাহ তোমাকে সুস্থতা দিন	May Allah give you health	الله يَعَافِيك	Allah ya'afik	আল্লাহ তোমাকেও সুস্থ রাখুন
+phrase	Greetings	مَا قَصَّرْت	Ma qassart	তুমি অনেক করেছো, ধন্যবাদ	You have done plenty, thank you	الْعَفْو	Al-afw	স্বাগতম
+phrase	Greetings	حَيَّاكَ الله	Hayyakallah	স্বাগতম	Welcome (Saudi)	الله يِحَيِّيك	Allah yihayyik	আল্লাহ তোমাকেও স্বাগত জানান
+phrase	Greetings	نَوَّرْتَنَا	Nawwartana	তুমি এসে আমাদের সম্মানিত করলে	You honoured us by coming			
+phrase	Greetings	وَحَشْتَنَا	Wahhashtana	তোমাকে মিস করেছি	We missed you	وَأَنْت وَحَشْتَنِي أَكْثَر	Wa anta wahhashtani akthar	তোমাকেও আরো বেশি মিস করেছি
+phrase	Daily	وَشْ تَسَوِّي الْحِين؟	Wash tasawwi al-hin?	এখন কী করছো?	What are you doing now?			
+phrase	Daily	أَنَا مَشْغُول شُوَيّ	Ana mashghul shuwayy	আমি একটু ব্যস্ত	I am a little busy			
+phrase	Daily	مَا أَدْرِي	Ma adri	আমি জানি না (সৌদি)	I don't know (Saudi)			
+phrase	Daily	مَعْلِيش	Ma'lish	সরি, কিছু মনে কোরো না	Sorry, never mind			
+phrase	Daily	أَبْشِر	Abshir	ঠিক আছে, হয়ে যাবে	Consider it done (Saudi)			
+phrase	Daily	سَمّ	Samm	বলো? / হ্যাঁ?	Yes? (when your name is called)			
+phrase	Daily	كِذَا؟	Kidha?	এভাবে?	Like this?			
+phrase	Daily	مُو كِذَا	Mu kidha	এভাবে না	Not like this			
+phrase	Daily	هَذَا زَيْن مَرَّة	Hadha zayn marra	এটা খুব ভালো	This is very good			
+phrase	Daily	اِنْتَظِر شُوَيّ	Intazir shuwayy	একটু অপেক্ষা করো	Wait a little			
+phrase	Daily	بَرُوح الْحِين	Baruh al-hin	আমি এখন যাচ্ছি	I am going now			
+phrase	Daily	بَرْجِع بَعْد شُوَيّ	Barji ba'd shuwayy	একটু পরে ফিরব	I will be back in a bit			
+phrase	Daily	وَشْ رَأْيَك؟	Wash ra'yak?	তোমার মত কী?	What do you think?			
+phrase	Daily	عَلَى كَيْفَك	Ala kayfak	তোমার ইচ্ছা	As you like			
+phrase	Daily	مَا فِي وَقْت	Ma fi waqt	সময় নেই	There is no time			
+phrase	Daily	عِنْدِي شُغْل الْحِين	Indi shughl al-hin	এখন আমার কাজ আছে	I have work now			
+phrase	Daily	خَلِّيهَا بَعْدَيْن	Khalliha ba'dayn	এটা পরে থাক	Leave it for later			
+phrase	Daily	يَلَّا بِنَا	Yalla bina	চলো যাই	Let's go			
+phrase	Home	وَينْ الْمِفْتَاح؟	Wayn al-miftah?	চাবি কোথায়?	Where is the key?			
+phrase	Home	الْبَاب مَقْفُول	Al-bab maqful	দরজা তালা দেওয়া	The door is locked			
+phrase	Home	الْبَاب مَفْتُوح	Al-bab maftuh	দরজা খোলা	The door is open			
+phrase	Home	شَغِّل الْمِرْوَحَة	Shaghghil al-mirwaha	পাখা চালু করো	Turn on the fan			
+phrase	Home	طَفِّ الْمِرْوَحَة	Taffi al-mirwaha	পাখা বন্ধ করো	Turn off the fan			
+phrase	Home	الْمَاء مَقْطُوع	Al-ma maqtu'	পানি বন্ধ হয়ে গেছে	The water is cut off			
+phrase	Home	الْكَهْرَبَاء مَقْطُوعَة	Al-kahraba maqtu'a	বিদ্যুৎ নেই	The power is out			
+phrase	Home	أَبْغَى أَنَام شُوَيّ	Abgha anam shuwayy	আমি একটু ঘুমাতে চাই	I want to sleep a little			
+phrase	Home	الْغُرْفَة حَارَّة مَرَّة	Al-ghurfa harra marra	ঘরটা খুব গরম	The room is very hot			
+phrase	Home	الْغُرْفَة بَارِدَة	Al-ghurfa barida	ঘরটা ঠান্ডা	The room is cold			
+phrase	Home	نَظِّف الْمَطْبَخ	Nazzif al-matbakh	রান্নাঘর পরিষ্কার করো	Clean the kitchen			
+phrase	Home	اِغْسِل الصُّحُون	Ighsil as-suhun	থালাবাসন ধোও	Wash the dishes			
+phrase	Home	وَينْ الْمِنْشَفَة؟	Wayn al-minshafa?	তোয়ালে কোথায়?	Where is the towel?			
+phrase	Home	حُطّ هَذَا هِنَا	Hutt hadha hina	এটা এখানে রাখো	Put this here			
+phrase	Home	شِيل هَذَا مِنْ هِنَا	Shil hadha min hina	এটা এখান থেকে সরাও	Remove this from here			
+phrase	Home	مِينْ عِنْد الْبَاب؟	Min ind al-bab?	দরজায় কে?	Who is at the door?			
+phrase	Home	اِدْخُل، تَفَضَّل	Idkhul, tafaddal	ভিতরে আসো, অনুগ্রহ করে	Come in, please			
+phrase	Home	أَبْغَى أَسْتَحِمّ	Abgha astahimm	আমি গোসল করতে চাই	I want to take a shower			
+phrase	Money	كَمْ رَاتِبَك؟	Kam ratibak?	তোমার বেতন কত?	How much is your salary?			
+phrase	Money	نَزَل الرَّاتِب؟	Nazal ar-ratib?	বেতন এসেছে কি?	Has the salary come?			
+phrase	Money	مَا نَزَل الرَّاتِب لِلْحِين	Ma nazal ar-ratib lil-hin	এখনো বেতন আসেনি	The salary has not come yet			
+phrase	Money	أَبْغَى أُحَوِّل فُلُوس	Abgha uhawwil fulus	আমি টাকা পাঠাতে চাই	I want to send money			
+phrase	Money	كَمْ سِعْر الصَّرْف الْيَوْم؟	Kam si'r as-sarf al-yawm?	আজ বিনিময় হার কত?	What is today's exchange rate?			
+phrase	Money	وَينْ الْبَنْك؟	Wayn al-bank?	ব্যাংক কোথায়?	Where is the bank?			
+phrase	Money	عِنْدِي حِسَاب فِي الْبَنْك	Indi hisab fil-bank	ব্যাংকে আমার হিসাব আছে	I have a bank account			
+phrase	Money	الْبِطَاقَة مَا تَشْتَغِل	Al-bitaqa ma tashtaghil	কার্ড কাজ করছে না	The card is not working			
+phrase	Money	مَا عِنْدِي كَاش	Ma indi kash	আমার কাছে নগদ টাকা নেই	I have no cash			
+phrase	Money	أَبْغَى فَكَّة	Abgha fakka	আমি খুচরা টাকা চাই	I want small change			
+phrase	Money	عِنْدَك فَكَّة؟	Indak fakka?	তোমার কাছে খুচরা আছে?	Do you have small change?			
+phrase	Money	هَذَا عَلَى حِسَابِي	Hadha ala hisabi	এটা আমি দেব	This is on me			
+phrase	Money	اِدْفَع الْإِيجَار الْيَوْم	Idfa' al-ijar al-yawm	আজ ভাড়া দাও	Pay the rent today			
+phrase	Money	كَمْ الْإِيجَار فِي الشَّهْر؟	Kam al-ijar fish-shahr?	মাসে ভাড়া কত?	How much is the monthly rent?			
+phrase	Weather	وَشْ الْجَوّ الْيَوْم؟	Wash al-jaww al-yawm?	আজ আবহাওয়া কেমন?	How is the weather today?			
+phrase	Weather	الْجَوّ حَارّ مَرَّة الْيَوْم	Al-jaww harr marra al-yawm	আজ খুব গরম	It is very hot today			
+phrase	Weather	فِي غُبَار الْيَوْم	Fi ghubar al-yawm	আজ ধুলো আছে	There is dust today			
+phrase	Weather	الْهَوَاء قَوِيّ	Al-hawa qawiyy	বাতাস জোরে বইছে	The wind is strong			
+phrase	Weather	بِينْزِل مَطَر الْيَوْم؟	Binzil matar al-yawm?	আজ কি বৃষ্টি হবে?	Will it rain today?			
+phrase	Weather	الْحَرَارَة كَمْ الْيَوْم؟	Al-harara kam al-yawm?	আজ তাপমাত্রা কত?	What is the temperature today?			
+phrase	Weather	أَبْغَى مَاء بَارِد مَرَّة	Abgha ma barid marra	খুব ঠান্ডা পানি চাই	I want very cold water			
+phrase	Weather	الْجَوّ زَيْن الْيَوْم	Al-jaww zayn al-yawm	আজ আবহাওয়া ভালো	The weather is good today			
+phrase	Weather	اللَّيْل بَارِد شُوَيّ	Al-layl barid shuwayy	রাতে একটু ঠান্ডা	The night is a little cold			
+phrase	Weather	لَا تَطْلَع فِي الْغُبَار	La tatla' fil-ghubar	ধুলোতে বের হয়ো না	Do not go out in the dust			
+phrase	Phone	وَشْ رَقْمَك؟	Wash raqmak?	তোমার নম্বর কী?	What is your number?			
+phrase	Phone	أَرْسِل لِي رَقْمَك	Arsil li raqmak	আমাকে তোমার নম্বর পাঠাও	Send me your number			
+phrase	Phone	أَرْسِل الْمَوْقِع	Arsil al-mawqi'	লোকেশন পাঠাও	Send the location			
+phrase	Phone	أَرْسِل صُورَة	Arsil sura	ছবি পাঠাও	Send a photo			
+phrase	Phone	كَلِّمْنِي بَعْد شُوَيّ	Kallimni ba'd shuwayy	একটু পরে আমাকে ফোন করো	Call me in a bit			
+phrase	Phone	مَا سَمِعْتَك زَيْن	Ma sami'tak zayn	তোমাকে ভালো শুনতে পাইনি	I did not hear you well			
+phrase	Phone	الصَّوْت مَوْ وَاضِح	As-sawt mu wadih	আওয়াজ স্পষ্ট না	The sound is not clear			
+phrase	Phone	الْخَطّ يَقْطَع	Al-khatt yaqta'	লাইন কেটে যাচ্ছে	The line keeps cutting			
+phrase	Phone	بَطَّارِيَّتِي خَلَصَت	Battariyyati khalasat	আমার ব্যাটারি শেষ	My battery died			
+phrase	Phone	أَبْغَى شَاحِن	Abgha shahin	আমি চার্জার চাই	I want a charger			
+phrase	Phone	فِي وَايْ فَاي هِنَا؟	Fi way fay hina?	এখানে ওয়াইফাই আছে?	Is there Wi-Fi here?			
+phrase	Phone	وَشْ كَلِمَة السِّرّ؟	Wash kalimat as-sirr?	পাসওয়ার্ড কী?	What is the password?			
+phrase	Phone	شَحَنْت رَصِيد؟	Shahant rasid?	ব্যালেন্স রিচার্জ করেছো?	Did you recharge your balance?			
+phrase	Phone	رَصِيدِي خَلَص	Rasidi khalas	আমার ব্যালেন্স শেষ	My balance is finished			
+phrase	Mosque	وَينْ أَقْرَب مَسْجِد؟	Wayn aqrab masjid?	সবচেয়ে কাছের মসজিদ কোথায়?	Where is the nearest mosque?			
+phrase	Mosque	مَتَى الْأَذَان؟	Mata al-adhan?	আজান কখন?	When is the adhan?			
+phrase	Mosque	قَامَت الصَّلَاة؟	Qamat as-sala?	নামাজ শুরু হয়েছে?	Has the prayer started?			
+phrase	Mosque	بَرُوح أُصَلِّي	Baruh usalli	আমি নামাজ পড়তে যাচ্ছি	I am going to pray			
+phrase	Mosque	صَلَّيْت؟	Sallayt?	নামাজ পড়েছো?	Have you prayed?			
+phrase	Mosque	وَينْ الْمُتَوَضَّأ؟	Wayn al-mutawadda?	অজুখানা কোথায়?	Where is the wudu area?			
+phrase	Mosque	أَبْغَى مُصَلَّى	Abgha musalla	আমি জায়নামাজ চাই	I want a prayer mat			
+phrase	Mosque	الْإِمَام يَقْرَأ زَيْن	Al-imam yaqra' zayn	ইমাম ভালো তিলাওয়াত করেন	The imam recites well			
+phrase	Mosque	يَوْم الْجُمُعَة الْمَسْجِد زَحْمَة	Yawm al-jumu'a al-masjid zahma	শুক্রবার মসজিদে ভিড়	On Friday the mosque is crowded			
+phrase	Mosque	لَا تَتَكَلَّم فِي الْمَسْجِد	La tatakallam fil-masjid	মসজিদে কথা বলো না	Do not talk in the mosque			
+phrase	Mosque	خَلِّ جَوَّالَك صَامِت	Khalli jawwalak samit	মোবাইল সাইলেন্ট রাখো	Keep your mobile silent			
+phrase	Mosque	بَعْد الصَّلَاة نَتَقَابَل	Ba'd as-sala nataqabal	নামাজের পর দেখা করব	We will meet after prayer			
+phrase	Barber	أَبْغَى أَحْلِق	Abgha ahliq	আমি চুল কাটতে চাই	I want a haircut			
+phrase	Barber	قَصِّر شُوَيّ	Qassir shuwayy	একটু ছোট করো	Shorten it a little			
+phrase	Barber	لَا تُقَصِّر مَرَّة	La tuqassir marra	খুব ছোট কোরো না	Do not make it too short			
+phrase	Barber	خَلِّيه طَوِيل شُوَيّ	Khallih tawil shuwayy	একটু লম্বা রাখো	Keep it a bit long			
+phrase	Barber	اِحْلِق لِحْيَتِي	Ihliq lihyati	আমার দাড়ি ছাঁটো	Trim my beard			
+phrase	Barber	سَوِّ الشَّارِب	Sawwi ash-sharib	গোঁফ ঠিক করো	Trim the moustache			
+phrase	Barber	كَمْ الْحِلَاقَة؟	Kam al-hilaqa?	চুল কাটা কত?	How much is the haircut?			
+phrase	Barber	بِالْمَقَصّ بَسّ	Bil-maqass bass	শুধু কাঁচি দিয়ে	With scissors only			
+phrase	Barber	لَا تَسْتَعْمِل الْمُوس	La tasta'mil al-mus	ক্ষুর ব্যবহার কোরো না	Do not use the razor			
+phrase	Barber	هَذَا زَيْن، خَلَاص	Hadha zayn, khalas	এটা ভালো, যথেষ্ট	This is good, enough			
+phrase	Restaurant	عِنْدَكُم طَاوِلَة فَاضِيَة؟	Indakum tawila fadiya?	খালি টেবিল আছে?	Do you have a free table?			
+phrase	Restaurant	أَبْغَى الْمَنِيو	Abgha al-manyu	আমি মেনু চাই	I want the menu			
+phrase	Restaurant	وَشْ عِنْدَكُم الْيَوْم؟	Wash indakum al-yawm?	আজ কী আছে?	What do you have today?			
+phrase	Restaurant	أَبْغَى نَفْس هَذَا	Abgha nafs hadha	আমি এটার মতোই চাই	I want the same as this			
+phrase	Restaurant	زَوِّد رُزّ شُوَيّ	Zawwid ruzz shuwayy	একটু ভাত বাড়াও	Add a little rice			
+phrase	Restaurant	زَوِّد صُوص	Zawwid sos	সস বাড়াও	Add sauce			
+phrase	Restaurant	مَا أَبْغَى بَصَل	Ma abgha basal	আমি পেঁয়াজ চাই না	I do not want onion			
+phrase	Restaurant	الْأَكْل بَارِد	Al-akl barid	খাবার ঠান্ডা	The food is cold			
+phrase	Restaurant	سَخِّن الْأَكْل	Sakhkhin al-akl	খাবার গরম করো	Heat the food			
+phrase	Restaurant	أَبْغَى مَاء زِيَادَة	Abgha ma ziyada	আরো পানি চাই	I want more water			
+phrase	Restaurant	جِيب الْحِسَاب	Jib al-hisab	বিল নিয়ে এসো	Bring the bill			
+phrase	Restaurant	الْحِسَاب كَمْ؟	Al-hisab kam?	বিল কত?	How much is the bill?			
+phrase	Restaurant	أَبْغَى أَخُذْه سَفَرِي	Abgha akhudhuh safari	পার্সেল নিতে চাই	I want it takeaway			
+phrase	Restaurant	الْأَكْل زَيْن مَرَّة	Al-akl zayn marra	খাবার খুব ভালো	The food is very good			
+phrase	Restaurant	مَتَى تِفْتَحُون؟	Mata tiftahun?	কখন খোলো?	When do you open?			
+phrase	Restaurant	تُوَصِّلُون لِلْبَيْت؟	Tuwassilun lil-bayt?	বাসায় ডেলিভারি দাও?	Do you deliver to the house?			
+phrase	Hotel	عِنْدِي حَجْز	Indi hajz	আমার বুকিং আছে	I have a booking			
+phrase	Hotel	أَبْغَى غُرْفَة لِلَيْلَة وَحْدَة	Abgha ghurfa lilayla wahda	এক রাতের জন্য রুম চাই	I want a room for one night			
+phrase	Hotel	كَمْ اللَّيْلَة؟	Kam al-layla?	এক রাত কত?	How much per night?			
+phrase	Hotel	الْفُطُور مَعَ الْغُرْفَة؟	Al-futur ma'a al-ghurfa?	রুমের সাথে নাশতা আছে?	Is breakfast included with the room?			
+phrase	Hotel	وَينْ الْمِصْعَد؟	Wayn al-mis'ad?	লিফট কোথায়?	Where is the lift?			
+phrase	Hotel	الْمُكَيِّف مَا يَشْتَغِل	Al-mukayyif ma yashtaghil	এসি কাজ করছে না	The AC is not working			
+phrase	Hotel	مَا فِي مَاء حَارّ	Ma fi ma harr	গরম পানি নেই	There is no hot water			
+phrase	Hotel	أَبْغَى مَنَاشِف زِيَادَة	Abgha manashif ziyada	আরো তোয়ালে চাই	I want more towels			
+phrase	Hotel	مَتَى الْخُرُوج؟	Mata al-khuruj?	চেকআউট কখন?	When is checkout?			
+phrase	Hotel	أَبْغَى أَمَدِّد لَيْلَة	Abgha amaddid layla	আরেক রাত বাড়াতে চাই	I want to extend one night			
+phrase	Hotel	وَينْ مَوْقِف السَّيَّارَات؟	Wayn mawqif as-sayyarat?	গাড়ি পার্কিং কোথায়?	Where is the car parking?			
+phrase	Hotel	الْغُرْفَة نَظِيفَة مَرَّة	Al-ghurfa nazifa marra	রুম খুব পরিষ্কার	The room is very clean			
+phrase	Airport	وَينْ مَكْتَب الْخُطُوط؟	Wayn maktab al-khutut?	এয়ারলাইনের অফিস কোথায়?	Where is the airline office?			
+phrase	Airport	هَذَا جَوَازِي	Hadha jawazi	এটা আমার পাসপোর্ট	This is my passport			
+phrase	Airport	هَذِي تَذْكِرَتِي	Hadhi tadhkirati	এটা আমার টিকিট	This is my ticket			
+phrase	Airport	كَمْ وَزْن الشَّنْطَة؟	Kam wazn ash-shanta?	ব্যাগের ওজন কত?	How much does the bag weigh?			
+phrase	Airport	الشَّنْطَة ثَقِيلَة	Ash-shanta thaqila	ব্যাগ ভারী	The bag is heavy			
+phrase	Airport	أَبْغَى مَقْعَد عِنْد الشُّبَّاك	Abgha maq'ad ind ash-shubbak	জানালার পাশে আসন চাই	I want a window seat			
+phrase	Airport	الطَّيَّارَة تَأَخَّرَت	At-tayyara ta'akhkharat	বিমান দেরি করেছে	The flight is delayed			
+phrase	Airport	مَتَى الْإِقْلَاع؟	Mata al-iqla'?	উড্ডয়ন কখন?	When is takeoff?			
+phrase	Airport	مَتَى الْوُصُول؟	Mata al-wusul?	পৌঁছানো কখন?	When is arrival?			
+phrase	Airport	وَينْ بَوَّابَة رَقَم خَمْسَة؟	Wayn bawwabat raqam khamsa?	৫ নম্বর গেট কোথায়?	Where is gate number five?			
+phrase	Airport	وَينْ اِسْتِلَام الْعَفْش؟	Wayn istilam al-afsh?	লাগেজ কোথায় পাবো?	Where is baggage claim?			
+phrase	Airport	عَفْشِي مَا وَصَل	Afshi ma wasal	আমার লাগেজ আসেনি	My luggage has not arrived			
+phrase	Airport	وَينْ الْجَوَازَات؟	Wayn al-jawazat?	পাসপোর্ট কন্ট্রোল কোথায়?	Where is passport control?			
+phrase	Airport	رِحْلَتِي الْيَوْم بِاللَّيْل	Rihlati al-yawm bil-layl	আমার ফ্লাইট আজ রাতে	My flight is tonight			
+phrase	Friends	تَعَال عِنْدِي الْيَوْم	Ta'al indi al-yawm	আজ আমার কাছে এসো	Come over to mine today			
+phrase	Friends	نَتَقَابَل بَعْد الشُّغْل	Nataqabal ba'd ash-shughl	কাজের পর দেখা করি	Let's meet after work			
+phrase	Friends	وَشْ تَسَوِّي بُكْرَة؟	Wash tasawwi bukra?	কাল কী করবে?	What are you doing tomorrow?			
+phrase	Friends	عِنْدَك وَقْت الْيَوْم؟	Indak waqt al-yawm?	আজ সময় আছে?	Do you have time today?			
+phrase	Friends	نَشْرَب شَاي مَعَ بَعْض	Nashrab shay ma'a ba'd	একসাথে চা খাই	Let's have tea together			
+phrase	Friends	أَنْت صَاحِبِي	Anta sahbi	তুমি আমার বন্ধু	You are my friend			
+phrase	Friends	لَا تَزْعَل	La taz'al	রাগ কোরো না	Do not be upset			
+phrase	Friends	أَنَا أَمْزَح مَعَك	Ana amzah ma'ak	আমি তোমার সাথে মজা করছি	I am joking with you			
+phrase	Friends	صَدِّقْنِي	Saddiqni	আমাকে বিশ্বাস করো	Believe me			
+phrase	Friends	وَشْ صَار؟	Wash sar?	কী হয়েছে?	What happened?			
+phrase	Friends	مَا صَار شَيْ	Ma sar shay	কিছু হয়নি	Nothing happened			
+phrase	Friends	اِجْلِس مَعَنَا	Ijlis ma'ana	আমাদের সাথে বসো	Sit with us			
+phrase	Friends	كُلْ مَعَنَا	Kul ma'ana	আমাদের সাথে খাও	Eat with us			
+phrase	Friends	بِنْرُوح السُّوق مَعَ بَعْض	Binruh as-suq ma'a ba'd	একসাথে বাজারে যাব	We will go to the market together			
+phrase	Shop	فِي خَصْم؟	Fi khasm?	ছাড় আছে?	Is there a discount?			
+phrase	Shop	هَذَا آخِر سِعْر؟	Hadha akhir si'r?	এটাই শেষ দাম?	Is this the final price?			
+phrase	Shop	نَزِّل شُوَيّ	Nazzil shuwayy	একটু কমাও	Lower it a little			
+phrase	Shop	أَبْغَى مَقَاس أَكْبَر	Abgha maqas akbar	বড় সাইজ চাই	I want a bigger size			
+phrase	Shop	أَجَرِّب هَذَا؟	Ajarrib hadha?	এটা পরে দেখতে পারি?	Can I try this on?			
+phrase	Shop	وَينْ غُرْفَة الْقِيَاس؟	Wayn ghurfat al-qiyas?	ট্রায়াল রুম কোথায়?	Where is the fitting room?			
+phrase	Shop	اللَّوْن هَذَا زَيْن	Al-lawn hadha zayn	এই রঙটা ভালো	This colour is good			
+phrase	Shop	أَبْغَى ضَمَان	Abgha daman	আমি ওয়ারেন্টি চাই	I want a warranty			
+phrase	Shop	مَتَى يِفْتَح الْمَحَلّ؟	Mata yiftah al-mahall?	দোকান কখন খোলে?	When does the shop open?			
+phrase	Shop	خَلِّيه عِنْدَك، بَرْجِع	Khallih indak, barji'	তোমার কাছে রাখো, ফিরে আসব	Keep it with you, I will come back			
+phrase	Work	وَشْ الشُّغْل الْيَوْم؟	Wash ash-shughl al-yawm?	আজ কাজ কী?	What is the work today?			
+phrase	Work	خَلَّصْت الشُّغْل؟	Khallast ash-shughl?	কাজ শেষ করেছো?	Did you finish the work?			
+phrase	Work	لِلْحِين مَا خَلَّصْت	Lil-hin ma khallast	এখনো শেষ করিনি	I have not finished yet			
+phrase	Work	اِشْتَغِل شُوَيّ شُوَيّ	Ishtaghil shuwayy shuwayy	আস্তে আস্তে কাজ করো	Work slowly and carefully			
+phrase	Work	لَا تِسْتَعْجِل	La tista'jil	তাড়াহুড়া কোরো না	Do not rush			
+phrase	Work	جِيب الْعُدَّة	Jib al-udda	যন্ত্রপাতি নিয়ে এসো	Bring the tools			
+phrase	Work	الْمَاكِينَة خَرْبَانَة	Al-makina kharbana	মেশিন নষ্ট	The machine is broken			
+phrase	Work	أَبْغَى قِطْعَة جَدِيدَة	Abgha qit'a jadida	নতুন যন্ত্রাংশ চাই	I want a new part			
+phrase	Work	اِفْحَص الضَّغْط	Ifhas ad-daght	চাপ পরীক্ষা করো	Check the pressure			
+phrase	Work	الْمَاء يِمْشِي زَيْن	Al-ma yimshi zayn	পানি ঠিকমতো চলছে	The water is flowing well			
+phrase	Work	سَكِّر الْمَحْبَس	Sakkir al-mahbas	ভালভ বন্ধ করো	Close the valve			
+phrase	Work	اِفْتَح الْمَحْبَس شُوَيّ	Iftah al-mahbas shuwayy	ভালভ একটু খোলো	Open the valve a little			
+phrase	Taxi	وَدِّينِي الْمَسْجِد	Waddini al-masjid	আমাকে মসজিদে নিয়ে যাও	Take me to the mosque			
+phrase	Taxi	وَدِّينِي هِنَا	Waddini hina	আমাকে এখানে নিয়ে যাও	Take me here			
+phrase	Taxi	اِمْشِ طَوَّالِي، بَعْدَيْن لُفّ	Imshi tawwali, ba'dayn luff	সোজা যাও, তারপর ঘোরো	Go straight, then turn			
+phrase	Taxi	وَقِّف عِنْد الْبَاب	Waqqif ind al-bab	দরজার কাছে থামো	Stop by the door			
+phrase	Taxi	هَذَا الْمَكَان صَحّ	Hadha al-makan sahh	এটাই ঠিক জায়গা	This is the right place			
+phrase	Taxi	كَمْ الْمِشْوَار؟	Kam al-mishwar?	যাত্রার ভাড়া কত?	How much is the trip?			
+phrase	Taxi	عِنْدَك صَرْف؟	Indak sarf?	খুচরা আছে?	Do you have change?			
+phrase	Taxi	اِنْزِلْنِي هِنَا	Inzilni hina	আমাকে এখানে নামিয়ে দাও	Drop me here			
+phrase	Food	أَبْغَى فُطُور	Abgha futur	আমি নাশতা চাই	I want breakfast			
+phrase	Food	أَبْغَى تَمْر وَقَهْوَة	Abgha tamr wa qahwa	খেজুর আর কফি চাই	I want dates and coffee			
+phrase	Food	الشَّاي حَالِي مَرَّة	Ash-shay hali marra	চা খুব মিষ্টি	The tea is very sweet			
+phrase	Food	زَوِّد سُكَّر شُوَيّ	Zawwid sukkar shuwayy	একটু চিনি বাড়াও	Add a little sugar			
+phrase	Food	أَبْغَى خُبْز زِيَادَة	Abgha khubz ziyada	আরো রুটি চাই	I want more bread			
+phrase	Food	تَبْغَى شَاي؟	Tabgha shay?	তুমি চা চাও?	Do you want tea?	إِي، أَبْغَى	I, abgha	হ্যাঁ, চাই
+phrase	Time	وَشْ الْيَوْم؟	Wash al-yawm?	আজ কী বার?	What day is it today?			
+phrase	Time	بُكْرَة عُطْلَة	Bukra utla	কাল ছুটি	Tomorrow is a holiday			
+phrase	Time	الْحِين وَقْت الشُّغْل	Al-hin waqt ash-shughl	এখন কাজের সময়	Now is work time			
+phrase	Time	بَعْد شُوَيّ بِنْرُوح	Ba'd shuwayy binruh	একটু পর যাব	We will go in a bit			
+phrase	Time	مِنْ الصُّبْح وَأَنَا أَنْتَظِر	Min as-subh wa ana antazir	সকাল থেকে অপেক্ষা করছি	I have been waiting since morning			
+phrase	Time	لَا تِتَأَخَّر بُكْرَة	La tit'akhkhar bukra	কাল দেরি কোরো না	Do not be late tomorrow			
+phrase	Help	وَينْ أَقْرَب صَيْدَلِيَّة؟	Wayn aqrab saydaliyya?	কাছের ফার্মেসি কোথায়?	Where is the nearest pharmacy?			
+phrase	Help	تِقْدَر تِسَاعِدْنِي؟	Tiqdar tisa'idni?	আমাকে সাহায্য করতে পারবে?	Can you help me?			
+phrase	Help	أَبْغَى أَتَعَلَّم عَرَبِي	Abgha ata'allam arabi	আমি আরবি শিখতে চাই	I want to learn Arabic			
+phrase	Help	عَلِّمْنِي كَلِمَات جَدِيدَة	Allimni kalimat jadida	আমাকে নতুন শব্দ শেখাও	Teach me new words			
+phrase	Help	وَشْ مَعْنَى هَذِي الْكَلِمَة؟	Wash ma'na hadhi al-kalima?	এই শব্দের অর্থ কী?	What does this word mean?			
+phrase	Help	اِكْتِبْهَا لِي	Uktibha li	এটা আমার জন্য লিখে দাও	Write it for me			
+phrase	Health	رَأْسِي يِعَوِّرْنِي	Ra'si yi'awwirni	আমার মাথা ব্যথা করছে	My head hurts			
+phrase	Health	سِنِّي يِعَوِّرْنِي	Sinni yi'awwirni	আমার দাঁত ব্যথা করছে	My tooth hurts			
+phrase	Health	أَبْغَى مُسَكِّن	Abgha musakkin	ব্যথার ওষুধ চাই	I want a painkiller			
+phrase	Health	مَتَى مَوْعِد الدُّكْتُور؟	Mata maw'id ad-duktur?	ডাক্তারের অ্যাপয়েন্টমেন্ট কখন?	When is the doctor's appointment?			
+phrase	Health	أَنَا تَعْبَان مَرَّة الْيَوْم	Ana ta'ban marra al-yawm	আজ খুব ক্লান্ত	I am very tired today			
+phrase	Health	لَازِم أَرْتَاح	Lazim artah	আমার বিশ্রাম দরকার	I need to rest			
+phrase	Health	خُذ الدَّوَاء بَعْد الْأَكْل	Khudh ad-dawa ba'd al-akl	খাওয়ার পর ওষুধ খাও	Take the medicine after food			
+phrase	Health	إِذَا مَا تَحَسَّنْت، رُوح الْمُسْتَشْفَى	Idha ma tahassant, ruh al-mustashfa	ভালো না হলে হাসপাতালে যাও	If you do not get better, go to the hospital			
+phrase	Emergency	اِنْتَبِه، فِي سَيَّارَة	Intabih, fi sayyara	সাবধান, গাড়ি আছে	Watch out, there is a car			
+phrase	Emergency	لَا تِلْمِس هَذَا	La tilmis hadha	এটা ছুঁয়ো না	Do not touch this			
+phrase	Emergency	اِطْلَع بَرَّا بِسُرْعَة	Itla' barra bisur'a	দ্রুত বাইরে বের হও	Get outside quickly			
+phrase	Emergency	كَلِّم الْإِسْعَاف الْحِين	Kallim al-is'af al-hin	এখনই অ্যাম্বুলেন্স ডাকো	Call an ambulance now			

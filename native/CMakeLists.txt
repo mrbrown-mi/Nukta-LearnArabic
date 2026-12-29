@@ -1,0 +1,11 @@
+cmake_minimum_required(VERSION 3.22)
+project(nukta_whisper)
+# WHISPER_SRC points at an extracted whisper.cpp release (MIT).
+set(WHISPER_BUILD_EXAMPLES OFF CACHE BOOL "" FORCE)
+set(WHISPER_BUILD_TESTS OFF CACHE BOOL "" FORCE)
+set(WHISPER_BUILD_SERVER OFF CACHE BOOL "" FORCE)
+set(BUILD_SHARED_LIBS OFF CACHE BOOL "" FORCE)
+set(GGML_OPENMP OFF CACHE BOOL "" FORCE)
+add_subdirectory(${WHISPER_SRC} whisper-build)
+add_library(nukta_whisper SHARED whisper_jni.cpp)
+target_link_libraries(nukta_whisper PRIVATE whisper log)
