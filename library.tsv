@@ -1,4 +1,4 @@
-# nukta-library version=1 words=410 phrases=486
+# nukta-library version=2 words=443 phrases=533
 type	category	arabic	translit	bengali	english	reply_arabic	reply_translit	reply_bengali
 word	Home	بَيْت	Bayt	বাড়ি	House			
 word	Home	بَاب	Bab	দরজা	Door			
@@ -896,3 +896,83 @@ phrase	Emergency	اِنْتَبِه، فِي سَيَّارَة	Intabih, fi sayy
 phrase	Emergency	لَا تِلْمِس هَذَا	La tilmis hadha	এটা ছুঁয়ো না	Do not touch this			
 phrase	Emergency	اِطْلَع بَرَّا بِسُرْعَة	Itla' barra bisur'a	দ্রুত বাইরে বের হও	Get outside quickly			
 phrase	Emergency	كَلِّم الْإِسْعَاف الْحِين	Kallim al-is'af al-hin	এখনই অ্যাম্বুলেন্স ডাকো	Call an ambulance now			
+word	Work	مَضَخَّة	Madakha	পাম্প	Pump			
+word	Work	مَحْبَس	Mahbas	ভালভ	Valve			
+word	Work	خَزَّان	Khazzan	ট্যাংক	Tank			
+word	Work	ضَغْط	Daght	চাপ	Pressure			
+word	Work	أُنْبُوب	Unbub	পাইপ	Pipe			
+word	Work	تَسَرُّب	Tasarrub	লিক / চুইয়ে পড়া	Leak			
+word	Work	كَيْبِل	Kaybil	ক্যাবল	Cable			
+word	Work	سِلْك	Silk	তার	Wire			
+word	Work	بَطَّارِيَّة	Battariyya	ব্যাটারি	Battery			
+word	Work	حَسَّاس	Hassas	সেন্সর	Sensor			
+word	Work	لَوْحَة تَحَكُّم	Lawhat tahakkum	কন্ট্রোল প্যানেল	Control panel			
+word	Work	غُرْفَة تَحَكُّم	Ghurfat tahakkum	কন্ট্রোল রুম	Control room			
+word	Work	رَادْيُو	Radyu	রেডিও	Radio			
+word	Work	لَيْف بَصَرِيّ	Layf basari	ফাইবার অপটিক	Fiber optic			
+word	Work	دِيكُودَر	Dikudar	ডিকোডার	Decoder			
+word	Work	صِمَام كَهْرَبَائِيّ	Simam kahraba'i	সলিনয়েড ভালভ	Solenoid valve			
+word	Work	مُشَغِّل	Mushaghghil	অপারেটর	Operator			
+word	Work	مَوْقِع عَمَل	Mawqi' amal	কাজের সাইট	Work site			
+word	Work	تَقْرِير	Taqrir	রিপোর্ট	Report			
+word	Work	صِيَانَة	Siyana	রক্ষণাবেক্ষণ	Maintenance			
+word	Work	تَرْكِيب	Tarkib	স্থাপন / ইনস্টলেশন	Installation			
+word	Work	اِخْتِبَار فَنِّيّ	Ikhtibar fanni	কারিগরি পরীক্ষা / টেস্ট	Technical test			
+word	Work	عُطْل	Utl	ত্রুটি / বিকল অবস্থা	Fault			
+word	Work	قَاطِع كَهْرَبَائِيّ	Qati' kahraba'i	সার্কিট ব্রেকার	Circuit breaker			
+word	Work	مُوَلِّد كَهْرَبَاء	Muwallid kahraba	জেনারেটর	Generator			
+word	Work	طَاقَة شَمْسِيَّة	Taqa shamsiyya	সৌরশক্তি	Solar power			
+word	Work	رَيّ	Rayy	সেচ	Irrigation			
+word	Work	مُسْتَوَى الْمَاء	Mustawa al-ma	পানির স্তর	Water level			
+word	Work	تَدَفُّق	Tadaffuq	প্রবাহ	Flow			
+word	Work	سَلَامَة	Salama	নিরাপত্তা	Safety			
+word	Work	تَصْرِيح عَمَل	Tasrih amal	কাজের অনুমতি	Work permit			
+word	Work	خُوذَة سَلَامَة	Khudhat salama	সেফটি হেলমেট	Safety helmet			
+word	Work	قُفَّازَات سَلَامَة	Quffazat salama	সেফটি গ্লাভস	Safety gloves			
+phrase	Work	فِيه تَسَرُّب مَاي هِنَا	Fih tasarrub may hina	এখানে পানি লিক হচ্ছে	There is a water leak here			
+phrase	Work	سَكِّر الْمَضَخَّة	Sakker al-madakha	পাম্প বন্ধ করো	Turn off the pump			
+phrase	Work	شَغِّل الْمَضَخَّة	Shaghghel al-madakha	পাম্প চালু করো	Turn on the pump			
+phrase	Work	الْمَضَخَّة مَا تِشْتَغِل	Al-madakha ma tishtaghil	পাম্প চলছে না	The pump is not working			
+phrase	Work	مُسْتَوَى الْمَاي نَازِل	Mustawa al-may nazil	পানির স্তর কমে গেছে	The water level is low			
+phrase	Work	مُسْتَوَى الْمَاي عَالِي	Mustawa al-may ali	পানির স্তর বেশি	The water level is high			
+phrase	Work	الضَّغْط عَالِي مَرَّة	Ad-daght ali marra	চাপ অনেক বেশি	The pressure is very high			
+phrase	Work	اِفْتَح الْمَحْبَس كَامِل	Iftah al-mahbas kamil	ভালভ পুরো খোলো	Open the valve fully			
+phrase	Work	الْمَحْبَس مَا يِفْتَح	Al-mahbas ma yaftah	ভালভ খুলছে না	The valve will not open			
+phrase	Work	الْمَحْبَس مَا يِسَكِّر	Al-mahbas ma yisakker	ভালভ বন্ধ হচ্ছে না	The valve will not close			
+phrase	Work	مَا فِيه كَهْرَبَا	Ma fih kahraba	বিদ্যুৎ নেই	There is no electricity			
+phrase	Work	الْكَهْرَبَا مَقْطُوعَة	Al-kahraba maqtu'a	বিদ্যুৎ কাটা আছে	The power is cut			
+phrase	Work	اِفْحَص الْكَيْبِل	Ifhas al-kaybil	ক্যাবল পরীক্ষা করো	Check the cable			
+phrase	Work	الْكَيْبِل مَقْطُوع	Al-kaybil maqtu'	ক্যাবল কাটা আছে	The cable is cut			
+phrase	Work	الْبَطَّارِيَّة ضَعِيفَة	Al-battariyya da'ifa	ব্যাটারি দুর্বল	The battery is weak			
+phrase	Work	بَدِّل الْبَطَّارِيَّة	Baddil al-battariyya	ব্যাটারি বদলাও	Replace the battery			
+phrase	Work	الْحَسَّاس خَرْبَان	Al-hassas kharban	সেন্সর নষ্ট	The sensor is faulty			
+phrase	Work	مَا فِيه إِشَارَة	Ma fih ishara	সিগন্যাল নেই	There is no signal			
+phrase	Work	الْإِشَارَة ضَعِيفَة	Al-ishara da'ifa	সিগন্যাল দুর্বল	The signal is weak			
+phrase	Work	اللَّوْحَة مَا تِسْتَجِيب	Al-lawha ma tastajib	প্যানেল সাড়া দিচ্ছে না	The panel is not responding			
+phrase	Work	أَعِدْ تَشْغِيل اللَّوْحَة	A'id tashghil al-lawha	প্যানেল রিস্টার্ট করো	Restart the panel			
+phrase	Work	جَرِّب مَرَّة ثَانِيَة	Jarrib marra thaniya	আরেকবার চেষ্টা করো	Try again			
+phrase	Work	اِشْتَغَل الْحِين؟	Ishtaghal al-hin?	এখন চলছে?	Is it working now?			
+phrase	Work	لِسَّا مَا اِشْتَغَل	Lissa ma ishtaghal	এখনো চলেনি	It is still not working			
+phrase	Work	كُلّ شَيْ تَمَام الْحَمْدُ لِلَّه	Kull shay tamam, alhamdulillah	সব ঠিক আছে, আলহামদুলিল্লাহ	Everything is fine, alhamdulillah			
+phrase	Work	أَرْسِل التَّقْرِير الْيَوْم	Arsil at-taqrir al-yawm	আজ রিপোর্ট পাঠাও	Send the report today			
+phrase	Work	خَلَّصْت الصِّيَانَة	Khallast as-siyana	রক্ষণাবেক্ষণ শেষ করেছি	I finished the maintenance			
+phrase	Work	نِحْتَاج صِيَانَة	Nahtaj siyana	রক্ষণাবেক্ষণ দরকার	We need maintenance			
+phrase	Work	رَكَّبْنَا الْجِهَاز الْجَدِيد	Rakkabna al-jihaz al-jadid	নতুন যন্ত্র বসিয়েছি	We installed the new device			
+phrase	Work	مَتَى نِرُوح الْمَوْقِع؟	Mata naruh al-mawqi'?	কখন সাইটে যাব?	When do we go to the site?			
+phrase	Work	أَنَا فِي الْمَوْقِع الْحِين	Ana fil-mawqi' al-hin	আমি এখন সাইটে আছি	I am at the site now			
+phrase	Work	أَرْسِل مَوْقِعَك	Arsil mawqi'ak	তোমার লোকেশন পাঠাও	Send your location			
+phrase	Work	صَوِّر الْمُشْكِلَة وَأَرْسِلْهَا	Sawwir al-mushkila wa arsilha	সমস্যার ছবি তুলে পাঠাও	Take a photo of the problem and send it			
+phrase	Work	لَا تِشَغِّل قَبْل مَا أَقُول لَك	La tshaghghil qabl ma aqul lak	আমি না বললে চালু করো না	Do not turn it on before I tell you			
+phrase	Work	خَلِّينَا نِفْحَص أَوَّل	Khallina nafsah awwal	আগে পরীক্ষা করি	Let us check first			
+phrase	Work	هَذَا يِحْتَاج قِطْعَة غِيَار	Hadha yahtaj qit'at ghiyar	এটার স্পেয়ার পার্ট লাগবে	This needs a spare part			
+phrase	Work	الْقِطْعَة مُو مَوْجُودَة	Al-qit'a mu mawjuda	পার্টটা পাওয়া যাচ্ছে না	The part is not available			
+phrase	Work	بُكْرَة نِكَمِّل	Bukra nukammil	কালকে বাকিটা শেষ করব	We will continue tomorrow			
+phrase	Work	الْيَوْم خَلَّصْنَا	Al-yawm khallasna	আজ শেষ করেছি	We are done for today			
+phrase	Work	سَلَامَتَك أَوَّلًا	Salamtak awwalan	তোমার নিরাপত্তা আগে	Your safety first			
+phrase	Work	اِلْبَس حِذَاء السَّلَامَة	Ilbas hidha' as-salama	সেফটি জুতা পরো	Wear safety shoes			
+phrase	Work	لَا تِقْرَب مِن الْكَهْرَبَا	La taqrab min al-kahraba	বিদ্যুতের কাছে যেও না	Do not go near the electricity			
+phrase	Money	أَبْغَى أَرْسِل فُلُوس لِأَهْلِي	Abgha arsil fulus li-ahli	পরিবারকে টাকা পাঠাতে চাই	I want to send money to my family			
+phrase	Work	إِقَامَتِي تِنْتَهِي قَرِيب	Iqamati tantahi qarib	আমার ইকামা শীঘ্রই শেষ হবে	My iqama expires soon			
+phrase	Work	أَبْغَى أُجَدِّد الْإِقَامَة	Abgha ujaddid al-iqama	ইকামা নবায়ন করতে চাই	I want to renew my iqama			
+phrase	Daily	عِنْدِي إِجَازَة الشَّهْر الْجَاي	Indi ijaza ash-shahr al-jay	আগামী মাসে আমার ছুটি আছে	I have leave next month			
+phrase	Daily	مُسَافِر بَنْغْلَادِيش قَرِيب	Musafir Bangladesh qarib	শীঘ্রই বাংলাদেশ যাচ্ছি	I am travelling to Bangladesh soon			
